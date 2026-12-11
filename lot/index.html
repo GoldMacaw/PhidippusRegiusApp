@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
-<title>Lot de Phidippus regius — Regius</title>
+<title>Lot de juvéniles — Jumping Spider Care</title>
 <link rel="stylesheet" href="../style.css">
 <style>
   .lot { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 16px; padding: 1.2rem 1.4rem; margin: 1.2rem 0; }
@@ -21,7 +21,7 @@
 <div class="page">
   <header class="top"><a class="brand" href="../index.html">Regius</a></header>
   <main>
-    <h1 id="title">Lot de Phidippus regius</h1>
+    <h1 id="title">Lot de juvéniles</h1>
     <p id="intro"></p>
     <div class="lot" id="lot" hidden><dl id="fields"></dl></div>
     <p class="note" id="declared"></p>
@@ -35,17 +35,17 @@
 <script>
 (function () {
   var T = {
-    fr: { title: "Lot de Phidippus regius", intro: "Ce QR décrit un lot de juvéniles d’une même ponte. Avec l’app, il crée la fiche de votre araignée en un geste.", bad: "Ce lien ne contient pas de lot lisible. Scannez de nouveau le QR.", breeder: "Éleveur", locality: "Localité", morph: "Variété ou lignée", mother: "Mère", father: "Père", hatch: "Sortie du cocon", count: "Juvéniles", declared: "Informations déclarées par l’éleveur.", open: "Ouvrir dans l’app", store: "Télécharger l’app", privacy: "Les informations du lot sont dans le lien lui-même : cette page ne les envoie nulle part." },
-    en: { title: "Phidippus regius clutch", intro: "This QR code describes slings from the same clutch. With the app, it creates your spider’s record in one tap.", bad: "This link does not contain a readable clutch. Scan the QR code again.", breeder: "Breeder", locality: "Locality", morph: "Morph or line", mother: "Mother", father: "Father", hatch: "Emerged", count: "Slings", declared: "Details declared by the breeder.", open: "Open in the app", store: "Get the app", privacy: "The clutch details are inside the link itself: this page does not send them anywhere." },
-    de: { title: "Gelege von Phidippus regius", intro: "Dieser QR-Code beschreibt Jungtiere aus demselben Gelege. Mit der App entsteht der Steckbrief deiner Spinne mit einem Tipp.", bad: "Dieser Link enthält kein lesbares Gelege. Scanne den QR-Code erneut.", breeder: "Züchter", locality: "Lokalität", morph: "Farbform oder Linie", mother: "Mutter", father: "Vater", hatch: "Kokon verlassen", count: "Jungtiere", declared: "Angaben des Züchters.", open: "In der App öffnen", store: "App laden", privacy: "Die Angaben stecken im Link selbst: Diese Seite sendet sie nirgendwohin." },
-    it: { title: "Covata di Phidippus regius", intro: "Questo QR descrive gli sling di una stessa covata. Con l’app crea la scheda del tuo ragno con un tocco.", bad: "Questo link non contiene una covata leggibile. Scansiona di nuovo il QR.", breeder: "Allevatore", locality: "Località", morph: "Varietà o linea", mother: "Madre", father: "Padre", hatch: "Uscita dal sacco ovigero", count: "Sling", declared: "Dati dichiarati dall’allevatore.", open: "Apri nell’app", store: "Scarica l’app", privacy: "I dati della covata sono nel link stesso: questa pagina non li invia da nessuna parte." },
-    es: { title: "Puesta de Phidippus regius", intro: "Este QR describe crías de una misma puesta. Con la app, crea la ficha de tu araña con un toque.", bad: "Este enlace no contiene una puesta legible. Vuelve a escanear el QR.", breeder: "Criador", locality: "Localidad", morph: "Variedad o línea", mother: "Madre", father: "Padre", hatch: "Salida de la ooteca", count: "Crías", declared: "Datos declarados por el criador.", open: "Abrir en la app", store: "Descargar la app", privacy: "Los datos de la puesta están en el propio enlace: esta página no los envía a ningún sitio." }
+    fr: { title: "Lot de juvéniles", species: "Espèce", intro: "Ce QR décrit un lot de juvéniles d’une même ponte. Avec l’app, il crée la fiche de votre araignée en un geste.", bad: "Ce lien ne contient pas de lot lisible. Scannez de nouveau le QR.", breeder: "Éleveur", locality: "Localité", morph: "Variété ou lignée", mother: "Mère", father: "Père", hatch: "Sortie du cocon", count: "Juvéniles", declared: "Informations déclarées par l’éleveur.", open: "Ouvrir dans l’app", store: "Télécharger l’app", privacy: "Les informations du lot sont dans le lien lui-même : cette page ne les envoie nulle part." },
+    en: { title: "Clutch of slings", species: "Species", intro: "This QR code describes slings from the same clutch. With the app, it creates your spider’s record in one tap.", bad: "This link does not contain a readable clutch. Scan the QR code again.", breeder: "Breeder", locality: "Locality", morph: "Morph or line", mother: "Mother", father: "Father", hatch: "Emerged", count: "Slings", declared: "Details declared by the breeder.", open: "Open in the app", store: "Get the app", privacy: "The clutch details are inside the link itself: this page does not send them anywhere." },
+    de: { title: "Gelege mit Jungtieren", species: "Art", intro: "Dieser QR-Code beschreibt Jungtiere aus demselben Gelege. Mit der App entsteht der Steckbrief deiner Spinne mit einem Tipp.", bad: "Dieser Link enthält kein lesbares Gelege. Scanne den QR-Code erneut.", breeder: "Züchter", locality: "Lokalität", morph: "Farbform oder Linie", mother: "Mutter", father: "Vater", hatch: "Kokon verlassen", count: "Jungtiere", declared: "Angaben des Züchters.", open: "In der App öffnen", store: "App laden", privacy: "Die Angaben stecken im Link selbst: Diese Seite sendet sie nirgendwohin." },
+    it: { title: "Covata di sling", species: "Specie", intro: "Questo QR descrive gli sling di una stessa covata. Con l’app crea la scheda del tuo ragno con un tocco.", bad: "Questo link non contiene una covata leggibile. Scansiona di nuovo il QR.", breeder: "Allevatore", locality: "Località", morph: "Varietà o linea", mother: "Madre", father: "Padre", hatch: "Uscita dal sacco ovigero", count: "Sling", declared: "Dati dichiarati dall’allevatore.", open: "Apri nell’app", store: "Scarica l’app", privacy: "I dati della covata sono nel link stesso: questa pagina non li invia da nessuna parte." },
+    es: { title: "Puesta de crías", species: "Especie", intro: "Este QR describe crías de una misma puesta. Con la app, crea la ficha de tu araña con un toque.", bad: "Este enlace no contiene una puesta legible. Vuelve a escanear el QR.", breeder: "Criador", locality: "Localidad", morph: "Variedad o línea", mother: "Madre", father: "Padre", hatch: "Salida de la ooteca", count: "Crías", declared: "Datos declarados por el criador.", open: "Abrir en la app", store: "Descargar la app", privacy: "Los datos de la puesta están en el propio enlace: esta página no los envía a ningún sitio." }
   };
   var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").slice(0, 2);
   var t = T[lang] || T.en;
   document.documentElement.lang = T[lang] ? lang : "en";
   function text(id, value) { document.getElementById(id).textContent = value; }
-  text("title", t.title); document.title = t.title + " — Regius";
+  text("title", t.title); document.title = t.title + " — Jumping Spider Care";
   text("open", t.open); text("store", t.store); text("privacy", t.privacy);
   var payload = location.hash.slice(1), lot = null;
   try {
@@ -61,17 +61,18 @@
   }
   text("intro", t.intro);
   text("declared", t.declared);
-  var rows = [["breeder", lot.b], ["locality", lot.l], ["morph", lot.o], ["mother", lot.m], ["father", lot.f], ["count", lot.n]];
+  var rows = [["breeder", lot.b], ["species", lot.s || "Phidippus regius"], ["locality", lot.l], ["morph", lot.o], ["mother", lot.m], ["father", lot.f], ["count", lot.n]];
   if (lot.h) {
     var p = String(lot.h).split("-").map(Number);
     var d = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12));
-    rows.splice(5, 0, ["hatch", isNaN(d) ? lot.h : d.toLocaleDateString(document.documentElement.lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })]);
+    rows.splice(6, 0, ["hatch", isNaN(d) ? lot.h : d.toLocaleDateString(document.documentElement.lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })]);
   }
   var dl = document.getElementById("fields");
   rows.forEach(function (row) {
     if (row[1] === undefined || row[1] === null || row[1] === "") return;
     var dt = document.createElement("dt"); dt.textContent = t[row[0]];
     var dd = document.createElement("dd"); dd.textContent = String(row[1]);
+    if (row[0] === "species") dd.style.fontStyle = "italic";
     dl.appendChild(dt); dl.appendChild(dd);
   });
   document.getElementById("lot").hidden = false;
