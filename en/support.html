@@ -24,7 +24,7 @@
 
   <main>
     <h1>Support</h1>
-    <p class="updated">Last updated: 10 December 2026</p>
+    <p class="updated">Last updated: 16 December 2026</p>
 
     <h2 id="contact">Contact</h2>
     <p>Write to <a href="mailto:yannick.berthoud@icloud.com?subject=Regius%20support">yannick.berthoud@icloud.com</a>. For a faster answer, please include:</p>
@@ -40,12 +40,13 @@
 
     <details id="backup">
       <summary>Is my data backed up?</summary>
-      <p>Your records are stored only on your device. The developer has no copy and cannot recover them. Two ways to protect them:</p>
+      <p>Your records are stored on your device, and in your private iCloud if you turn on sync. The developer has no copy and cannot recover them. Two ways to protect them:</p>
       <ol>
         <li><strong>Device backup:</strong> iPhone iCloud Backup (Settings &gt; [your name] &gt; iCloud &gt; iCloud Backup) or a computer backup (Finder or Apple Devices) includes the app’s data.</li>
         <li><strong>Manual export:</strong> in the app, Settings &gt; Transfer &amp; Backup &gt; “Export All Records”. Save the <code>.regius</code> file in Files, iCloud Drive or on a computer. To restore it, use “Import Records”.</li>
       </ol>
-      <p>Note: deleting the app deletes its data from the device.</p>
+      <p>iCloud sync (next question) also keeps your records in your iCloud, but it is not a backup: a deleted record is also deleted from iCloud and from your other devices.</p>
+      <p>Note: deleting the app deletes its data from the device (synced data stays in iCloud).</p>
     </details>
 
     <details id="transfer">
@@ -61,7 +62,19 @@
 
     <details id="sync">
       <summary>Can I sync my records between iPhone and iPad?</summary>
-      <p>Not yet. iCloud sync is planned. Meanwhile, use export and import of <code>.regius</code> files.</p>
+      <p>Yes, from version 1.1. In the app, open Settings &gt; Storage and turn on “Sync with iCloud” on each device (iPhone, iPad, Mac). All of them must be signed in to the same Apple Account, with iCloud turned on. Your records, care log and photos are then copied to your private iCloud and appear on each of your devices. Turning sync on erases nothing: the records already on the device and in iCloud are merged.</p>
+      <p>Sync is automatic; “Sync Now” starts it on demand. The developer has no access to this data. Without sync, you can still use export and import of <code>.regius</code> files.</p>
+    </details>
+
+    <details id="family-collection">
+      <summary>How does the family collection work?</summary>
+      <p>The family collection lets several people look after the same spiders, each on their own device with their own Apple Account. It requires Premium and iCloud sync for the owner of the collection.</p>
+      <ol>
+        <li>In Settings &gt; Family collection, tap “Invite someone” and send the invitation (Messages, email…).</li>
+        <li>For each person, choose “View only” (read-only) or “View and manage” (add and edit records, log care). You can change this choice or remove a person at any time.</li>
+        <li>The invited person opens the invitation on a device signed in to iCloud with Regius installed, then accepts it: the collection’s records appear in their app. They also enjoy Premium for as long as they belong to the collection.</li>
+      </ol>
+      <p>To leave, a member taps “Leave the family collection” in Settings &gt; Family collection. The shared records then disappear from their devices, as they also do if the member is removed or the owner stops sharing; their personal records remain theirs. Records they had moved to the family collection stay there.</p>
     </details>
 
     <details id="notifications">
@@ -70,14 +83,14 @@
     </details>
 
     <details id="purchases">
-      <summary>How do I restore purchases? (Premium, coming later)</summary>
-      <p>Premium is not available yet. When it is, purchases will be tied to your Apple Account: on a new device, sign in with the same Apple Account and tap “Restore Purchases” on the Premium screen.</p>
-      <p>You will manage or cancel a subscription in Settings &gt; [your name] &gt; Subscriptions. Refunds are handled by Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+      <summary>How do I restore my Premium purchases?</summary>
+      <p>Purchases are tied to your Apple Account: on a new device, sign in with the same Apple Account, open the Premium screen and tap “Restore Purchases”. If you use Apple’s Family Sharing, the members of your family group benefit in the same way.</p>
+      <p>To manage or cancel a subscription: Settings &gt; [your name] &gt; Subscriptions. Premium stays active until the end of the period you have already paid for. Refunds are handled by Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details id="language">
       <summary>How do I change the app’s language?</summary>
-      <p>In iOS Settings &gt; Apps &gt; Regius &gt; Language. The app is available in French, English, German, Italian and Spanish.</p>
+      <p>In the app, open Settings &gt; Language. By default, the app follows your device’s language. The app is available in French, English, German, Italian and Spanish.</p>
     </details>
 
     <p>See also: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>

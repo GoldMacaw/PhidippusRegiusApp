@@ -24,7 +24,7 @@
 
   <main>
     <h1>Support</h1>
-    <p class="updated">Zuletzt aktualisiert: 10. Dezember 2026</p>
+    <p class="updated">Zuletzt aktualisiert: 16. Dezember 2026</p>
 
     <h2 id="kontakt">Kontakt</h2>
     <p>Schreiben Sie an <a href="mailto:yannick.berthoud@icloud.com?subject=Regius%20Support">yannick.berthoud@icloud.com</a> (auf Deutsch, Französisch oder Englisch). Für eine schnellere Antwort geben Sie bitte an:</p>
@@ -40,12 +40,13 @@
 
     <details id="backup">
       <summary>Werden meine Daten gesichert?</summary>
-      <p>Ihre Steckbriefe sind nur auf Ihrem Gerät gespeichert. Der Entwickler hat keine Kopie und kann sie nicht wiederherstellen. Zwei Möglichkeiten, sie zu schützen:</p>
+      <p>Ihre Steckbriefe sind auf Ihrem Gerät gespeichert und, wenn Sie die Synchronisierung aktivieren, in Ihrer privaten iCloud. Der Entwickler hat keine Kopie und kann sie nicht wiederherstellen. Zwei Möglichkeiten, sie zu schützen:</p>
       <ol>
         <li><strong>Geräte-Backup:</strong> Das iCloud-Backup des iPhone (Einstellungen &gt; [Ihr Name] &gt; iCloud &gt; iCloud-Backup) oder ein Backup auf dem Computer (Finder oder Apple Geräte) enthält die Daten der App.</li>
         <li><strong>Manueller Export:</strong> In der App unter Einstellungen &gt; Übergabe und Backup &gt; „Alle Steckbriefe exportieren“. Speichern Sie die <code>.regius</code>-Datei in Dateien, iCloud Drive oder auf einem Computer. Zum Wiederherstellen verwenden Sie „Steckbriefe importieren“.</li>
       </ol>
-      <p>Achtung: Wenn Sie die App löschen, werden ihre Daten vom Gerät gelöscht.</p>
+      <p>Die iCloud-Synchronisierung (nächste Frage) bewahrt Ihre Steckbriefe zusätzlich in Ihrer iCloud auf, ist aber kein Backup: Ein gelöschter Steckbrief wird auch in iCloud und auf Ihren anderen Geräten gelöscht.</p>
+      <p>Achtung: Wenn Sie die App löschen, werden ihre Daten vom Gerät gelöscht (synchronisierte Daten bleiben in iCloud).</p>
     </details>
 
     <details id="uebergabe">
@@ -61,7 +62,19 @@
 
     <details id="sync">
       <summary>Kann ich meine Steckbriefe zwischen iPhone und iPad synchronisieren?</summary>
-      <p>Noch nicht. Die iCloud-Synchronisierung ist geplant. Bis dahin nutzen Sie Export und Import von <code>.regius</code>-Dateien.</p>
+      <p>Ja, ab Version 1.1. Öffnen Sie in der App Einstellungen &gt; Speicherort und aktivieren Sie auf jedem Gerät (iPhone, iPad, Mac) „Mit iCloud synchronisieren“. Alle Geräte müssen mit demselben Apple Account angemeldet sein und iCloud verwenden. Ihre Steckbriefe, Ihr Protokoll und Ihre Fotos werden dann in Ihre private iCloud kopiert und erscheinen auf jedem Ihrer Geräte. Beim Aktivieren wird nichts gelöscht: Die bereits auf dem Gerät und in iCloud vorhandenen Steckbriefe werden zusammengeführt.</p>
+      <p>Die Synchronisierung läuft automatisch; „Jetzt synchronisieren“ startet sie bei Bedarf. Der Entwickler hat keinen Zugriff auf diese Daten. Ohne Synchronisierung können Sie weiterhin Export und Import von <code>.regius</code>-Dateien nutzen.</p>
+    </details>
+
+    <details id="familienbestand">
+      <summary>Wie funktioniert der Familienbestand?</summary>
+      <p>Mit dem Familienbestand können mehrere Personen dieselben Spinnen betreuen, jede auf ihrem eigenen Gerät mit ihrem eigenen Apple Account. Er setzt Premium und die iCloud-Synchronisierung bei der Inhaberin oder beim Inhaber des Bestands voraus.</p>
+      <ol>
+        <li>Tippen Sie unter Einstellungen &gt; Familienbestand auf „Jemanden einladen“ und senden Sie die Einladung (Nachrichten, E-Mail …).</li>
+        <li>Wählen Sie für jede Person „Nur ansehen“ (nur lesen) oder „Ansehen und verwalten“ (Steckbriefe hinzufügen und ändern, Pflege erfassen). Sie können diese Wahl jederzeit ändern oder eine Person entfernen.</li>
+        <li>Die eingeladene Person öffnet die Einladung auf einem bei iCloud angemeldeten Gerät, auf dem Regius installiert ist, und nimmt sie an: Die Steckbriefe des Bestands erscheinen in ihrer App. Sie erhält zudem Premium, solange sie zum Bestand gehört.</li>
+      </ol>
+      <p>Um den Bestand zu verlassen, tippt ein Mitglied unter Einstellungen &gt; Familienbestand auf „Familienbestand verlassen“. Die geteilten Steckbriefe verschwinden dann von seinen Geräten, ebenso wenn es entfernt wird oder die Freigabe beendet wird; seine persönlichen Steckbriefe bleiben seine eigenen. Steckbriefe, die es in den Familienbestand verschoben hatte, bleiben dort.</p>
     </details>
 
     <details id="mitteilungen">
@@ -70,14 +83,14 @@
     </details>
 
     <details id="kaeufe">
-      <summary>Wie stelle ich Käufe wieder her? (Premium, später)</summary>
-      <p>Premium ist noch nicht verfügbar. Sobald es verfügbar ist, sind Käufe an Ihren Apple Account gebunden: Melden Sie sich auf einem neuen Gerät mit demselben Apple Account an und tippen Sie im Premium-Bildschirm auf „Käufe wiederherstellen“.</p>
-      <p>Ein Abonnement verwalten oder kündigen Sie unter Einstellungen &gt; [Ihr Name] &gt; Abonnements. Rückerstattungen bearbeitet Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+      <summary>Wie stelle ich meine Premium-Käufe wieder her?</summary>
+      <p>Käufe sind an Ihren Apple Account gebunden: Melden Sie sich auf einem neuen Gerät mit demselben Apple Account an, öffnen Sie den Premium-Bildschirm und tippen Sie auf „Käufe wiederherstellen“. Wenn Sie die Familienfreigabe von Apple nutzen, profitieren die Mitglieder Ihrer Familiengruppe auf dieselbe Weise.</p>
+      <p>Ein Abonnement verwalten oder kündigen Sie unter Einstellungen &gt; [Ihr Name] &gt; Abonnements. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv. Rückerstattungen bearbeitet Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details id="sprache">
       <summary>Wie ändere ich die Sprache der App?</summary>
-      <p>In den iOS-Einstellungen &gt; Apps &gt; Regius &gt; Sprache. Die App ist auf Französisch, Englisch, Deutsch, Italienisch und Spanisch verfügbar.</p>
+      <p>Öffnen Sie in der App Einstellungen &gt; Sprache. Standardmässig folgt die App der Sprache Ihres Geräts. Die App ist auf Französisch, Englisch, Deutsch, Italienisch und Spanisch verfügbar.</p>
     </details>
 
     <p>Siehe auch: <a href="privacy.html">Datenschutzerklärung</a> · <a href="terms.html">Nutzungsbedingungen</a></p>

@@ -24,7 +24,7 @@
 
   <main>
     <h1>Supporto</h1>
-    <p class="updated">Ultimo aggiornamento: 10 dicembre 2026</p>
+    <p class="updated">Ultimo aggiornamento: 16 dicembre 2026</p>
 
     <h2 id="contatto">Contatto</h2>
     <p>Scrivi a <a href="mailto:yannick.berthoud@icloud.com?subject=Supporto%20Regius">yannick.berthoud@icloud.com</a> (in italiano, francese o inglese). Per una risposta più rapida, indica:</p>
@@ -40,12 +40,13 @@
 
     <details id="backup">
       <summary>I miei dati sono salvati?</summary>
-      <p>Le tue schede sono conservate solo sul tuo dispositivo. Lo sviluppatore non ne ha copia e non può recuperarle. Due modi per proteggerle:</p>
+      <p>Le tue schede sono conservate sul tuo dispositivo, e nel tuo iCloud privato se attivi la sincronizzazione. Lo sviluppatore non ne ha copia e non può recuperarle. Due modi per proteggerle:</p>
       <ol>
         <li><strong>Backup del dispositivo:</strong> il backup iCloud dell’iPhone (Impostazioni &gt; [il tuo nome] &gt; iCloud &gt; Backup iCloud) o il backup sul computer (Finder o Dispositivi Apple) include i dati dell’app.</li>
         <li><strong>Esportazione manuale:</strong> nell’app, Impostazioni &gt; Trasferimento e backup &gt; «Esporta tutte le schede». Salva il file <code>.regius</code> in File, iCloud Drive o su un computer. Per ripristinarlo, usa «Importa schede».</li>
       </ol>
-      <p>Attenzione: eliminare l’app elimina i suoi dati dal dispositivo.</p>
+      <p>La sincronizzazione iCloud (domanda successiva) conserva le tue schede anche nel tuo iCloud, ma non è un backup: una scheda eliminata viene eliminata anche in iCloud e sugli altri tuoi dispositivi.</p>
+      <p>Attenzione: eliminare l’app elimina i suoi dati dal dispositivo (i dati sincronizzati restano in iCloud).</p>
     </details>
 
     <details id="trasferimento">
@@ -61,7 +62,19 @@
 
     <details id="sincronizzazione">
       <summary>Posso sincronizzare le schede tra iPhone e iPad?</summary>
-      <p>Non ancora. La sincronizzazione iCloud è prevista. Nel frattempo usa l’esportazione e l’importazione dei file <code>.regius</code>.</p>
+      <p>Sì, a partire dalla versione 1.1. Nell’app apri Impostazioni &gt; Archiviazione e attiva «Sincronizza con iCloud» su ogni dispositivo (iPhone, iPad, Mac). Tutti devono essere collegati allo stesso Apple Account, con iCloud attivo. Le tue schede, il registro e le foto vengono allora copiati nel tuo iCloud privato e compaiono su ciascuno dei tuoi dispositivi. All’attivazione non viene cancellato nulla: le schede già presenti sul dispositivo e in iCloud vengono riunite.</p>
+      <p>La sincronizzazione è automatica; «Sincronizza ora» la avvia su richiesta. Lo sviluppatore non ha accesso a questi dati. Senza sincronizzazione puoi sempre usare l’esportazione e l’importazione dei file <code>.regius</code>.</p>
+    </details>
+
+    <details id="allevamento-famiglia">
+      <summary>Come funziona l’allevamento di famiglia?</summary>
+      <p>L’allevamento di famiglia permette di seguire gli stessi ragni in più persone, ognuna sul proprio dispositivo con il proprio Apple Account. Richiede Premium e la sincronizzazione iCloud da parte del proprietario dell’allevamento.</p>
+      <ol>
+        <li>In Impostazioni &gt; Allevamento di famiglia, tocca «Invita qualcuno» e invia l’invito (Messaggi, e-mail…).</li>
+        <li>Per ogni persona, scegli «Solo consultare» (sola lettura) o «Consultare e gestire» (aggiungere e modificare schede, registrare le cure). Puoi cambiare questa scelta o rimuovere una persona in qualsiasi momento.</li>
+        <li>La persona invitata apre l’invito su un dispositivo collegato a iCloud su cui è installata Regius, poi lo accetta: le schede dell’allevamento compaiono nella sua app. Beneficia anche di Premium finché fa parte dell’allevamento.</li>
+      </ol>
+      <p>Per andarsene, un membro tocca «Lascia l’allevamento di famiglia» in Impostazioni &gt; Allevamento di famiglia. Le schede condivise scompaiono allora dai suoi dispositivi, come accade anche se viene rimosso o se il proprietario interrompe la condivisione; le sue schede personali restano sue. Le schede che aveva spostato nell’allevamento di famiglia vi restano.</p>
     </details>
 
     <details id="notifiche">
@@ -70,14 +83,14 @@
     </details>
 
     <details id="acquisti">
-      <summary>Come ripristino gli acquisti? (Premium, in futuro)</summary>
-      <p>Premium non è ancora disponibile. Quando lo sarà, gli acquisti saranno legati al tuo Apple Account: su un nuovo dispositivo accedi con lo stesso Apple Account e tocca «Ripristina acquisti» nella schermata Premium.</p>
-      <p>Potrai gestire o disdire un abbonamento in Impostazioni &gt; [il tuo nome] &gt; Abbonamenti. I rimborsi sono gestiti da Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+      <summary>Come ripristino gli acquisti Premium?</summary>
+      <p>Gli acquisti sono legati al tuo Apple Account: su un nuovo dispositivo accedi con lo stesso Apple Account, apri la schermata Premium e tocca «Ripristina acquisti». Se usi In famiglia di Apple, i membri del tuo gruppo famigliare ne beneficiano allo stesso modo.</p>
+      <p>Puoi gestire o disdire un abbonamento in Impostazioni &gt; [il tuo nome] &gt; Abbonamenti. Premium resta attivo fino alla fine del periodo già pagato. I rimborsi sono gestiti da Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details id="lingua">
       <summary>Come cambio la lingua dell’app?</summary>
-      <p>In Impostazioni di iOS &gt; App &gt; Regius &gt; Lingua. L’app è disponibile in francese, inglese, tedesco, italiano e spagnolo.</p>
+      <p>Nell’app, apri Impostazioni &gt; Lingua. Per impostazione predefinita, l’app segue la lingua del dispositivo. L’app è disponibile in francese, inglese, tedesco, italiano e spagnolo.</p>
     </details>
 
     <p>Vedi anche: <a href="privacy.html">Informativa sulla privacy</a> · <a href="terms.html">Condizioni d’uso</a></p>

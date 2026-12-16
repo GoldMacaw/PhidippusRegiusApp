@@ -24,7 +24,7 @@
 
   <main>
     <h1>Soporte</h1>
-    <p class="updated">Última actualización: 10 de diciembre de 2026</p>
+    <p class="updated">Última actualización: 16 de diciembre de 2026</p>
 
     <h2 id="contacto">Contacto</h2>
     <p>Escribe a <a href="mailto:yannick.berthoud@icloud.com?subject=Soporte%20Regius">yannick.berthoud@icloud.com</a> (en español, francés o inglés). Para una respuesta más rápida, indica:</p>
@@ -40,12 +40,13 @@
 
     <details id="copia">
       <summary>¿Se guarda una copia de mis datos?</summary>
-      <p>Tus fichas se guardan solo en tu dispositivo. El desarrollador no tiene ninguna copia y no puede recuperarlas. Dos formas de protegerlas:</p>
+      <p>Tus fichas se guardan en tu dispositivo, y en tu iCloud privado si activas la sincronización. El desarrollador no tiene ninguna copia y no puede recuperarlas. Dos formas de protegerlas:</p>
       <ol>
         <li><strong>Copia de seguridad del dispositivo:</strong> la copia en iCloud del iPhone (Ajustes &gt; [tu nombre] &gt; iCloud &gt; Copia en iCloud) o la copia en el ordenador (Finder o Dispositivos Apple) incluye los datos de la app.</li>
         <li><strong>Exportación manual:</strong> en la app, Ajustes &gt; Transferencia y copia de seguridad &gt; «Exportar todas las fichas». Guarda el archivo <code>.regius</code> en Archivos, iCloud Drive o en un ordenador. Para restaurarlo, usa «Importar fichas».</li>
       </ol>
-      <p>Atención: borrar la app borra sus datos del dispositivo.</p>
+      <p>La sincronización con iCloud (siguiente pregunta) también guarda tus fichas en tu iCloud, pero no es una copia de seguridad: una ficha borrada también se borra en iCloud y en tus otros dispositivos.</p>
+      <p>Atención: borrar la app borra sus datos del dispositivo (los datos sincronizados permanecen en iCloud).</p>
     </details>
 
     <details id="transferencia">
@@ -61,7 +62,19 @@
 
     <details id="sincronizacion">
       <summary>¿Puedo sincronizar mis fichas entre iPhone y iPad?</summary>
-      <p>Todavía no. La sincronización con iCloud está prevista. Mientras tanto, usa la exportación y la importación de archivos <code>.regius</code>.</p>
+      <p>Sí, a partir de la versión 1.1. En la app, abre Ajustes &gt; Almacenamiento y activa «Sincronizar con iCloud» en cada dispositivo (iPhone, iPad, Mac). Todos deben tener la sesión iniciada con la misma cuenta de Apple y iCloud activado. Tus fichas, tu registro y tus fotos se copian entonces en tu iCloud privado y aparecen en cada uno de tus dispositivos. Al activarla no se borra nada: las fichas que ya están en el dispositivo y en iCloud se reúnen.</p>
+      <p>La sincronización es automática; «Sincronizar ahora» la inicia cuando quieras. El desarrollador no tiene acceso a estos datos. Sin sincronización, puedes seguir usando la exportación y la importación de archivos <code>.regius</code>.</p>
+    </details>
+
+    <details id="coleccion-familiar">
+      <summary>¿Cómo funciona la colección familiar?</summary>
+      <p>La colección familiar permite cuidar las mismas arañas entre varias personas, cada una en su dispositivo y con su propia cuenta de Apple. Requiere Premium y la sincronización con iCloud por parte del propietario de la colección.</p>
+      <ol>
+        <li>En Ajustes &gt; Colección familiar, toca «Invitar a alguien» y envía la invitación (Mensajes, correo electrónico…).</li>
+        <li>Para cada persona, elige «Solo consultar» (solo lectura) o «Consultar y gestionar» (añadir y modificar fichas, anotar los cuidados). Puedes cambiar esta elección o quitar a una persona en cualquier momento.</li>
+        <li>La persona invitada abre la invitación en un dispositivo con sesión iniciada en iCloud y con Regius instalada, y la acepta: las fichas de la colección aparecen en su app. También disfruta de Premium mientras forme parte de la colección.</li>
+      </ol>
+      <p>Para irse, un miembro toca «Salir de la colección familiar» en Ajustes &gt; Colección familiar. Las fichas compartidas desaparecen entonces de sus dispositivos, igual que si se le quita o si el propietario deja de compartir; sus fichas personales siguen siendo suyas. Las fichas que había movido a la colección familiar se quedan en ella.</p>
     </details>
 
     <details id="notificaciones">
@@ -70,14 +83,14 @@
     </details>
 
     <details id="compras">
-      <summary>¿Cómo restauro mis compras? (Premium, más adelante)</summary>
-      <p>Premium aún no está disponible. Cuando lo esté, las compras estarán vinculadas a tu cuenta de Apple: en un dispositivo nuevo, inicia sesión con la misma cuenta de Apple y toca «Restaurar compras» en la pantalla de Premium.</p>
-      <p>Podrás gestionar o cancelar una suscripción en Ajustes &gt; [tu nombre] &gt; Suscripciones. Los reembolsos los gestiona Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+      <summary>¿Cómo restauro mis compras de Premium?</summary>
+      <p>Las compras están vinculadas a tu cuenta de Apple: en un dispositivo nuevo, inicia sesión con la misma cuenta de Apple, abre la pantalla de Premium y toca «Restaurar compras». Si usas En familia de Apple, los miembros de tu grupo familiar se benefician de la misma forma.</p>
+      <p>Puedes gestionar o cancelar una suscripción en Ajustes &gt; [tu nombre] &gt; Suscripciones. Premium sigue activo hasta el final del periodo ya pagado. Los reembolsos los gestiona Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details id="idioma">
       <summary>¿Cómo cambio el idioma de la app?</summary>
-      <p>En Ajustes de iOS &gt; Apps &gt; Regius &gt; Idioma. La app está disponible en francés, inglés, alemán, italiano y español.</p>
+      <p>En la app, abre Ajustes &gt; Idioma. Por defecto, la app sigue el idioma de tu dispositivo. La app está disponible en francés, inglés, alemán, italiano y español.</p>
     </details>
 
     <p>Consulta también: <a href="privacy.html">Política de privacidad</a> · <a href="terms.html">Condiciones de uso</a></p>

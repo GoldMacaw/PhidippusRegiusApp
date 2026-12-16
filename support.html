@@ -24,7 +24,7 @@
 
   <main>
     <h1>Support</h1>
-    <p class="updated">Dernière mise à jour : 10 décembre 2026</p>
+    <p class="updated">Dernière mise à jour : 16 décembre 2026</p>
 
     <h2 id="contact">Nous contacter</h2>
     <p>Écrivez à <a href="mailto:yannick.berthoud@icloud.com?subject=Support%20Regius">yannick.berthoud@icloud.com</a>. Pour une réponse plus rapide, indiquez :</p>
@@ -40,12 +40,13 @@
 
     <details id="sauvegarde">
       <summary>Mes données sont-elles sauvegardées ?</summary>
-      <p>Vos fiches sont stockées uniquement sur votre appareil. Le développeur n’en a aucune copie et ne peut pas les récupérer. Deux façons de les protéger :</p>
+      <p>Vos fiches sont stockées sur votre appareil, et dans votre iCloud privé si vous activez la synchronisation. Le développeur n’en a aucune copie et ne peut pas les récupérer. Deux façons de les protéger :</p>
       <ol>
         <li><strong>Sauvegarde de l’appareil :</strong> la sauvegarde iCloud de l’iPhone (Réglages &gt; [votre nom] &gt; iCloud &gt; Sauvegarde iCloud) ou la sauvegarde sur ordinateur (Finder ou Apple Devices) inclut les données de l’app.</li>
         <li><strong>Export manuel :</strong> dans l’app, Réglages &gt; Transfert et sauvegarde &gt; « Exporter toutes les fiches ». Enregistrez le fichier <code>.regius</code> dans Fichiers, iCloud Drive ou sur un ordinateur. Pour le restaurer, utilisez « Importer des fiches ».</li>
       </ol>
-      <p>Attention : supprimer l’app supprime ses données de l’appareil.</p>
+      <p>La synchronisation iCloud (question suivante) garde aussi vos fiches dans votre iCloud, mais ce n’est pas une sauvegarde : une fiche supprimée l’est aussi dans iCloud et sur vos autres appareils.</p>
+      <p>Attention : supprimer l’app supprime ses données de l’appareil (les données synchronisées restent dans iCloud).</p>
     </details>
 
     <details id="transfert">
@@ -61,7 +62,19 @@
 
     <details id="synchronisation">
       <summary>Puis-je synchroniser mes fiches entre iPhone et iPad ?</summary>
-      <p>Pas encore. La synchronisation iCloud est prévue. En attendant, utilisez l’export et l’import de fichiers <code>.regius</code>.</p>
+      <p>Oui, à partir de la version 1.1. Dans l’app, ouvrez Réglages &gt; Stockage et activez « Synchroniser avec iCloud » sur chaque appareil (iPhone, iPad, Mac). Tous doivent être connectés au même compte Apple, avec iCloud activé. Vos fiches, votre journal et vos photos sont alors copiés dans votre iCloud privé et se retrouvent sur chacun de vos appareils. À l’activation, rien n’est effacé : les fiches déjà présentes sur l’appareil et dans iCloud sont réunies.</p>
+      <p>La synchronisation est automatique ; « Synchroniser maintenant » la lance à la demande. Le développeur n’a pas accès à ces données. Sans synchronisation, vous pouvez toujours passer par l’export et l’import de fichiers <code>.regius</code>.</p>
+    </details>
+
+    <details id="elevage-familial">
+      <summary>Comment fonctionne l’élevage familial ?</summary>
+      <p>L’élevage familial permet de suivre les mêmes araignées à plusieurs, chacun sur son appareil avec son propre compte Apple. Il nécessite Premium et la synchronisation iCloud chez le propriétaire de l’élevage.</p>
+      <ol>
+        <li>Dans Réglages &gt; Élevage familial, touchez « Inviter quelqu’un » et envoyez l’invitation (Messages, e-mail…).</li>
+        <li>Pour chaque personne, choisissez « Consulter » (lecture seule) ou « Consulter et gérer » (ajouter des fiches, les modifier, noter les soins). Vous pouvez changer ce choix ou retirer une personne à tout moment.</li>
+        <li>La personne invitée ouvre l’invitation sur un appareil connecté à iCloud où Regius est installé, puis l’accepte : les fiches de l’élevage apparaissent dans son app. Elle profite aussi de Premium tant qu’elle fait partie de l’élevage.</li>
+      </ol>
+      <p>Pour partir, un membre touche « Quitter l’élevage familial » dans Réglages &gt; Élevage familial. Les fiches partagées disparaissent alors de ses appareils, de même s’il est retiré ou si le propriétaire arrête le partage ; ses fiches personnelles restent les siennes. Les fiches qu’il avait placées dans l’élevage familial y restent.</p>
     </details>
 
     <details id="notifications">
@@ -70,14 +83,14 @@
     </details>
 
     <details id="achats">
-      <summary>Comment restaurer mes achats ? (Premium, à venir)</summary>
-      <p>Premium n’est pas encore disponible. Quand il le sera, les achats seront liés à votre compte Apple : sur un nouvel appareil, connectez-vous avec le même identifiant Apple et touchez « Restaurer les achats » dans l’écran Premium.</p>
-      <p>La gestion ou la résiliation d’un abonnement se fera dans Réglages &gt; [votre nom] &gt; Abonnements. Les remboursements relèvent d’Apple : <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+      <summary>Comment restaurer mes achats Premium ?</summary>
+      <p>Les achats sont liés à votre compte Apple : sur un nouvel appareil, connectez-vous avec le même compte Apple, ouvrez l’écran Premium et touchez « Restaurer les achats ». Si vous utilisez le Partage familial d’Apple, les membres de votre groupe familial en profitent de la même façon.</p>
+      <p>Pour gérer ou résilier un abonnement : Réglages &gt; [votre nom] &gt; Abonnements. Premium reste actif jusqu’à la fin de la période déjà payée. Les remboursements relèvent d’Apple : <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
     </details>
 
     <details id="langue">
       <summary>Comment changer la langue de l’app ?</summary>
-      <p>Dans les Réglages d’iOS &gt; Apps &gt; Regius &gt; Langue. L’app est disponible en français, anglais, allemand, italien et espagnol.</p>
+      <p>Dans l’app, ouvrez Réglages &gt; Langue. Par défaut, l’app suit la langue de votre appareil. L’app est disponible en français, anglais, allemand, italien et espagnol.</p>
     </details>
 
     <p>Voir aussi : <a href="privacy.html">Politique de confidentialité</a> · <a href="terms.html">Conditions d’utilisation</a></p>
