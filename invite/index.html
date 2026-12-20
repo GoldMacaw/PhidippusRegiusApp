@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Invitation — Jumping Spider Care</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jumping Spider Care">
+<meta property="og:title" content="Invitation · Jumping Spider Care">
+<meta property="og:description" content="Rejoignez un élevage d’araignées sauteuses · Join a jumping spider collection">
+<meta property="og:url" content="https://goldmacaw.github.io/PhidippusRegiusApp/invite/">
+<meta property="og:image" content="https://goldmacaw.github.io/PhidippusRegiusApp/invite/icon.png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .invite { text-align: center; max-width: 30rem; margin: 2rem auto; }
+  .invite img { width: 104px; height: 104px; border-radius: 24px; }
+  .invite h1 { margin: 1.2rem 0 .4rem; overflow-wrap: anywhere; }
+  .steps { text-align: left; margin: 1.6rem auto; padding-left: 1.4rem; }
+  .steps li { margin: .5rem 0; }
+  .actions { display: flex; flex-direction: column; gap: .8rem; margin: 1.6rem 0; }
+  .button { display: block; padding: .9rem 1.2rem; border-radius: 999px; background: #9a3f1c; color: #fff; text-decoration: none; font-weight: 600; }
+  .button.secondary { background: transparent; color: inherit; border: 1px solid currentColor; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="page">
+  <main class="invite">
+    <img src="icon.png" alt="">
+    <h1 id="title">Invitation</h1>
+    <p id="intro"></p>
+    <p id="rights"></p>
+    <ol class="steps" id="steps"><li id="s1"></li><li id="s2"></li></ol>
+    <div class="actions">
+      <a class="button secondary" id="store" href="https://apps.apple.com/app/id6845608621">Jumping Spider Care</a>
+      <a class="button" id="join" hidden></a>
+    </div>
+    <p class="note" id="note"></p>
+    <p class="note" id="privacy"></p>
+  </main>
+</div>
+<script>
+(function () {
+  var T = {
+ "fr": {
+  "title": "Invitation à un élevage",
+  "intro": "On vous invite à suivre cet élevage dans Jumping Spider Care.",
+  "view": "Vous pourrez consulter les fiches.",
+  "edit": "Vous pourrez consulter les fiches, noter les soins et ajouter des araignées.",
+  "s1": "Installez l’app, si ce n’est pas déjà fait.",
+  "s2": "Revenez ici et touchez «\u00a0Rejoindre l’élevage\u00a0».",
+  "join": "Rejoindre l’élevage",
+  "store": "Télécharger l’app",
+  "note": "Il faut un iPhone, un iPad ou un Mac connecté à iCloud. Ce lien ne sert qu’à une personne.",
+  "privacy": "L’invitation est dans le lien lui-même : cette page ne l’envoie nulle part.",
+  "bad": "Cette invitation n’est pas lisible. Demandez un nouveau lien."
+ },
+ "en": {
+  "title": "Invitation to a collection",
+  "intro": "You’re invited to follow this collection in Jumping Spider Care.",
+  "view": "You’ll be able to view the records.",
+  "edit": "You’ll be able to view the records, log care and add spiders.",
+  "s1": "Install the app, if you haven’t already.",
+  "s2": "Come back here and tap “Join the collection”.",
+  "join": "Join the collection",
+  "store": "Get the app",
+  "note": "You need an iPhone, iPad or Mac signed in to iCloud. This link works for one person only.",
+  "privacy": "The invitation is inside the link itself: this page does not send it anywhere.",
+  "bad": "This invitation can’t be read. Ask for a new link."
+ },
+ "de": {
+  "title": "Einladung zu einem Bestand",
+  "intro": "Du bist eingeladen, diesem Bestand in Jumping Spider Care zu folgen.",
+  "view": "Du kannst die Steckbriefe ansehen.",
+  "edit": "Du kannst die Steckbriefe ansehen, Pflege eintragen und Spinnen hinzufügen.",
+  "s1": "Installiere die App, falls noch nicht geschehen.",
+  "s2": "Komm hierher zurück und tippe auf „Bestand beitreten“.",
+  "join": "Bestand beitreten",
+  "store": "App laden",
+  "note": "Du brauchst ein iPhone, iPad oder einen Mac mit iCloud-Anmeldung. Dieser Link gilt nur für eine Person.",
+  "privacy": "Die Einladung steckt im Link selbst: Diese Seite sendet sie nirgendwohin.",
+  "bad": "Diese Einladung ist nicht lesbar. Bitte um einen neuen Link."
+ },
+ "it": {
+  "title": "Invito a un allevamento",
+  "intro": "Ti invitano a seguire questo allevamento in Jumping Spider Care.",
+  "view": "Potrai consultare le schede.",
+  "edit": "Potrai consultare le schede, annotare le cure e aggiungere ragni.",
+  "s1": "Installa l’app, se non l’hai già fatto.",
+  "s2": "Torna qui e tocca «Unisciti all’allevamento».",
+  "join": "Unisciti all’allevamento",
+  "store": "Scarica l’app",
+  "note": "Serve un iPhone, un iPad o un Mac connesso a iCloud. Questo link vale per una sola persona.",
+  "privacy": "L’invito è nel link stesso: questa pagina non lo invia da nessuna parte.",
+  "bad": "Questo invito non è leggibile. Chiedi un nuovo link."
+ },
+ "es": {
+  "title": "Invitación a una colección",
+  "intro": "Te invitan a seguir esta colección en Jumping Spider Care.",
+  "view": "Podrás consultar las fichas.",
+  "edit": "Podrás consultar las fichas, anotar los cuidados y añadir arañas.",
+  "s1": "Instala la app, si aún no la tienes.",
+  "s2": "Vuelve aquí y toca «Unirme a la colección».",
+  "join": "Unirme a la colección",
+  "store": "Descargar la app",
+  "note": "Necesitas un iPhone, iPad o Mac conectado a iCloud. Este enlace sirve para una sola persona.",
+  "privacy": "La invitación está en el propio enlace: esta página no la envía a ningún sitio.",
+  "bad": "Esta invitación no se puede leer. Pide un enlace nuevo."
+ }
+};
+  var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").slice(0, 2);
+  if (!T[lang]) lang = "en";
+  var t = T[lang];
+  document.documentElement.lang = lang;
+  function text(id, value) { document.getElementById(id).textContent = value; }
+  ["s1", "s2", "join", "store", "note", "privacy"].forEach(function (id) { text(id, t[id]); });
+  var data = null;
+  try {
+    var b64 = location.hash.slice(1).replace(/-/g, "+").replace(/_/g, "/");
+    while (b64.length % 4) b64 += "=";
+    data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64), function (c) { return c.charCodeAt(0); })));
+  } catch (e) { data = null; }
+  // Seul un lien de partage iCloud est accepté : la page ne peut pas servir à rediriger ailleurs.
+  var target = null;
+  try { target = new URL(data.u); } catch (e) { target = null; }
+  if (!target || target.protocol !== "https:" || !/(^|\.)icloud\.com$/.test(target.hostname)) {
+    text("title", t.title); text("intro", t.bad);
+    ["steps", "note", "privacy"].forEach(function (id) { document.getElementById(id).hidden = true; });
+    return;
+  }
+  var name = typeof data.t === "string" && data.t ? data.t.slice(0, 80) : t.title;
+  text("title", name); document.title = name + " — Jumping Spider Care";
+  text("intro", t.intro);
+  text("rights", data.e === true ? t.edit : t.view);
+  var join = document.getElementById("join");
+  join.href = target.href; join.hidden = false;
+})();
+</script>
+</body>
+</html>
