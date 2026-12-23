@@ -2,38 +2,391 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Información legal y soporte de la app Regius.">
-<title>Regius — información legal y soporte</title>
-<link rel="stylesheet" href="../style.css">
-<link rel="alternate" hreflang="fr" href="../index.html">
-<link rel="alternate" hreflang="en" href="../en/index.html">
-<link rel="alternate" hreflang="de" href="../de/index.html">
-<link rel="alternate" hreflang="it" href="../it/index.html">
-<link rel="alternate" hreflang="es" href="../es/index.html">
-<link rel="alternate" hreflang="x-default" href="../index.html">
+<meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<title>Jumping Spider Care: la app de cría de arañas saltarinas</title>
+<meta name="description" content="App para iPhone, iPad y Mac para criar Phidippus regius y otras arañas saltarinas: los cuidados de hoy, un registro de comidas y mudas, un diagnóstico por urgencia y una guía basada en la ciencia. Gratis, sin cuenta.">
+<meta name="apple-itunes-app" content="app-id=6845608621">
+<link rel="canonical" href="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
+<link rel="alternate" hreflang="fr" href="https://goldmacaw.github.io/PhidippusRegiusApp/">
+<link rel="alternate" hreflang="en" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
+<link rel="alternate" hreflang="de" href="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
+<link rel="alternate" hreflang="it" href="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
+<link rel="alternate" hreflang="es" href="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
+<link rel="alternate" hreflang="x-default" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../home.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jumping Spider Care">
+<meta property="og:title" content="Jumping Spider Care: la app de cría de arañas saltarinas">
+<meta property="og:description" content="Los cuidados de hoy, un registro de comidas y mudas, un diagnóstico y una guía basada en la ciencia para Phidippus regius y otras arañas saltarinas. Gratis en iPhone, iPad y Mac.">
+<meta property="og:url" content="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Primer plano de una araña saltarina, Phidippus regius">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app",
+   "name": "Jumping Spider Care",
+   "description": "App de cría para Phidippus regius y otras arañas saltarinas: los cuidados de hoy, un registro de comidas, mudas y sacos de huevos, un diagnóstico ordenado por urgencia y una guía basada en la ciencia.",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
+   "url": "https://goldmacaw.github.io/PhidippusRegiusApp/es/",
+   "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621",
+   "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png",
+   "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/es/elevage-light-880.webp",
+   "inLanguage": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+   ],
+   "isAccessibleForFree": true,
+   "author": {
+    "@type": "Person",
+    "name": "Yannick Berthoud"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Versión gratuita",
+     "price": "0",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium anual",
+     "price": "14.99",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium mensual",
+     "price": "2.49",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium de por vida",
+     "price": "69.99",
+     "priceCurrency": "EUR"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es Jumping Spider Care?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Una app para iPhone, iPad y Mac para quienes crían arañas saltarinas, sobre todo Phidippus regius. Reúne un registro de cría, recordatorios de cuidados, un diagnóstico de los problemas frecuentes y una guía basada en la ciencia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La app es gratuita?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La guía, el diagnóstico, los recordatorios y la sincronización con iCloud son gratuitos, con 10 fichas de 3 especies. Premium, opcional, quita esos límites."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué especies incluye?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi y Hyllus walckenaeri, además de seis tarántulas del género Typhochlaena. También puedes añadir otros géneros y especies."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué mi araña saltarina ya no come?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Casi siempre es normal: se acerca una muda (premuda) o la araña simplemente no tiene hambre. En cambio, un abdomen arrugado o muy pequeño es una señal que hay que tomar en serio; la pestaña Diagnóstico de la app trata cada caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito una cuenta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sin cuenta, sin anuncios y sin rastreo. Tus fichas se quedan en tu dispositivo y, si activas la sincronización, en tu iCloud privado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar la app en iPhone, iPad y Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Activa la sincronización con iCloud en Ajustes › Almacenamiento en cada dispositivo conectado con la misma Cuenta de Apple. Es gratis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Pueden varias personas cuidar la misma colección?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, con la colección familiar de Premium. Invitas a alguien, que puede ver las fichas o también gestionarlas, y recibe Premium mientras forme parte de ella."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo cedo una araña con su historial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En la ficha, toca «Transferir ficha…» y envía el archivo por AirDrop, Mensajes o correo. El nuevo criador lo abre en la app y recibe la foto y todo el historial. Es gratis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si dejo Premium?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Todas tus fichas siguen visibles y editables. Solo no puedes añadir más allá del límite gratuito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La app sustituye al veterinario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El contenido es solo informativo. Para la salud de un animal, consulta a un veterinario o a un especialista."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<div class="page">
-  <header class="top">
-    <a class="brand" href="index.html">Regius</a>
-    <nav class="lang" aria-label="Idioma"><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../en/index.html" hreflang="en" lang="en">English</a> <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> <span aria-current="true">Español</span></nav>
-  </header>
+<a class="skip" href="#content">Ir al contenido</a>
 
-  <main>
-    <h1>Regius</h1>
-    <p class="updated">Última actualización: 10 de diciembre de 2026</p>
-    <p>Regius es una app para iOS que reúne una guía científica sobre la araña saltarina <i>Phidippus regius</i> y una herramienta para el seguimiento de tu colección. Tus datos se quedan en tu dispositivo.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="../img/icon-256.png" width="34" height="34" alt="">Jumping Spider Care</a>
+    <nav aria-label="Secciones"><a href="#features">Funciones</a><a href="#pricing">Precios</a><a href="#questions">Preguntas</a></nav>
+    <a class="btn s" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Descargar</a>
+  </div>
+</header>
 
-    <ul class="cards">
-      <li><a href="privacy.html"><strong>Política de privacidad</strong><span>Qué datos, dónde se guardan, tus derechos.</span></a></li>
-      <li><a href="terms.html"><strong>Condiciones de uso</strong><span>Uso de la app, límites del contenido, propiedad intelectual.</span></a></li>
-      <li><a href="support.html"><strong>Soporte</strong><span>Contacto y preguntas frecuentes.</span></a></li>
-    </ul>
-  </main>
+<main id="content">
 
-  <footer>Regius · Yannick Berthoud, Rue du Clédard 1, 1740 Neyruz, Suiza · <a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></footer>
+<section class="hero" id="top">
+  <p class="kicker">Para iPhone, iPad y Mac</p>
+  <h1>Los cuidados justos.<br>En el momento justo.</h1>
+  <p class="lead">La app de cría de arañas saltarinas.</p>
+  <div class="row">
+    <a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Descargar en el App Store</a>
+  </div>
+  <small>Gratis · Sin cuenta · Sin anuncios</small>
+  <div class="stage">
+    <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
+    <div class="ph l"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/guide-dark-440.webp 440w, ../img/es/guide-dark-880.webp 880w" sizes="260px"><img src="../img/es/guide-light-880.webp" srcset="../img/es/guide-light-440.webp 440w, ../img/es/guide-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="La Guía de la app, con el capítulo destacado sobre la visión"></picture></div>
+    <div class="ph"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/elevage-dark-440.webp 440w, ../img/es/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/es/elevage-light-880.webp" srcset="../img/es/elevage-light-440.webp 440w, ../img/es/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" alt="Colección: una comida pendiente hoy para Bahia con el botón Hecho, y debajo las seis arañas de la colección" fetchpriority="high"></picture></div>
+    <div class="ph r"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/fiche-dark-440.webp 440w, ../img/es/fiche-dark-880.webp 880w" sizes="260px"><img src="../img/es/fiche-light-880.webp" srcset="../img/es/fiche-light-440.webp 440w, ../img/es/fiche-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="Ficha de Bahia, hembra adulta, con botones de comida, muda, agua y más"></picture></div>
+  </div>
+</section>
+
+<section class="band intro">
+  <div class="wrap mid">
+    <h2 class="rv">Una araña saltarina no te dice qué le pasa.</h2>
+    <p class="lead rv">Esto es lo que más preocupa a los criadores, y lo que cambia la app.</p>
+  </div>
+</section>
+
+<div id="features">
+
+<section class="feat t-moss">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«Otra vez se me olvidó darle de comer.»</p>
+      <h2>La app te dice a quién alimentar hoy.</h2>
+      <p>Un recordatorio en el momento justo. Un toque: «Hecho».</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/elevage-dark-440.webp 440w, ../img/es/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/es/elevage-light-880.webp" srcset="../img/es/elevage-light-440.webp 440w, ../img/es/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Sección Hoy de la colección: una comida pendiente para Bahia con el botón Hecho"></picture></div>
+  </div>
+</section>
+<section class="feat t-apricot">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«¿Cuándo fue su última muda?»</p>
+      <h2>Toda su historia, de un vistazo.</h2>
+      <p>Comidas, mudas, rechazos y sacos de huevos, cada uno con su fecha.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/fiche-dark-440.webp 440w, ../img/es/fiche-dark-880.webp 880w" sizes="320px"><img src="../img/es/fiche-light-880.webp" srcset="../img/es/fiche-light-440.webp 440w, ../img/es/fiche-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Ficha de Bahia: foto, botones de comida, muda, agua y más, y una sugerencia de comida"></picture></div>
+  </div>
+</section>
+<section class="feat t-iris">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«Lleva 5 días rechazando su mosca.»</p>
+      <h2>¿Premuda o problema? Ahora tienes referencias.</h2>
+      <p>Sin recordatorios de comida durante la premuda. La app avisa de los rechazos que se alargan.</p>
+    </div>
+    <div class="ph peek low rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/diagnostic-dark-440.webp 440w, ../img/es/diagnostic-dark-880.webp 880w" sizes="320px"><img src="../img/es/diagnostic-light-880.webp" srcset="../img/es/diagnostic-light-440.webp 440w, ../img/es/diagnostic-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Pestaña Diagnóstico: el rechazo de comida, casi siempre una muda cercana o una araña sin hambre"></picture></div>
+  </div>
+</section>
+<section class="feat t-alert">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«Se ha quedado atascada en la muda. ¿Qué hago?»</p>
+      <h2>Los gestos correctos, enseguida.</h2>
+      <p>Señales, causas y qué hacer, ordenados por urgencia.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/probleme-dark-440.webp 440w, ../img/es/probleme-dark-880.webp 880w" sizes="320px"><img src="../img/es/probleme-light-880.webp" srcset="../img/es/probleme-light-440.webp 440w, ../img/es/probleme-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Página de un problema de muda difícil, marcado como urgente, con las señales y las causas posibles"></picture></div>
+  </div>
+</section>
+<section class="feat t-water">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«En los foros, cada uno dice lo contrario.»</p>
+      <h2>Una guía basada en la ciencia.</h2>
+      <p>36 capítulos, con sus fuentes.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/guide-dark-440.webp 440w, ../img/es/guide-dark-880.webp 880w" sizes="320px"><img src="../img/es/guide-light-880.webp" srcset="../img/es/guide-light-440.webp 440w, ../img/es/guide-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Guía: los tutoriales de la app y el capítulo destacado sobre la visión"></picture></div>
+  </div>
+</section>
+<section class="feat t-stone wide">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">«Un cuaderno, una hoja de cálculo y el resto de memoria.»</p>
+      <h2>Todo en un solo lugar. En todos tus dispositivos.</h2>
+      <p>iPhone, iPad y Mac, sincronizados con iCloud, gratis.</p>
+    </div>
+    <div class="pad rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/es/ipad-dark-720.webp 720w, ../img/es/ipad-dark-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px"><img src="../img/es/ipad-light-1440.webp" srcset="../img/es/ipad-light-720.webp 720w, ../img/es/ipad-light-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px" width="1440" height="1920" loading="lazy" alt="La app en iPad: la colección a la izquierda y la ficha de Bahia abierta a la derecha"></picture></div>
+  </div>
+</section>
+
 </div>
+
+<section class="band">
+  <div class="wrap mid">
+    <p class="tag t-plain rv">«Parece complicado.»</p>
+    <h2 class="rv">Listo en 3 pasos.</h2>
+    <ol class="steps">
+      <li class="rv"><h3>Añade tu araña</h3></li>
+      <li class="rv"><h3>Toca «Hecho»</h3></li>
+      <li class="rv"><h3>Sigue los recordatorios</h3></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band velvet">
+  <div class="wrap mid">
+    <p class="tag t-plain rv">«¿Otra cuenta que crear?»</p>
+    <h2 class="rv">No. Tus datos se quedan contigo.</h2>
+    <p class="lead rv">El desarrollador no ve nada de lo que introduces.</p>
+    <div class="facts">
+      <div class="rv"><h3>Sin cuenta</h3></div>
+      <div class="rv"><h3>Sin anuncios ni rastreo</h3></div>
+      <div class="rv"><h3>En tu dispositivo y tu iCloud</h3></div>
+      <div class="rv"><h3>«Datos no recopilados»</h3></div>
+    </div>
+    <p class="more"><a href="privacy.html">Leer la política de privacidad</a></p>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="mid">
+      <p class="tag t-plain rv">«¿Otra suscripción?»</p>
+      <h2 class="rv">Lo esencial es gratis. Para siempre.</h2>
+      <p class="lead rv">Premium, para colecciones grandes. También con un pago único de por vida.</p>
+    </div>
+    <div class="price">
+      <div class="box rv">
+        <h3>Gratis</h3>
+        <ul>
+          <li>Toda la guía y el diagnóstico</li>
+          <li>Los cuidados de hoy y los recordatorios</li>
+          <li>La sincronización con iCloud</li>
+          <li>La transferencia de fichas a otro criador</li>
+          <li>10 fichas, de 3 especies</li>
+        </ul>
+        <div class="amt"><div class="big">0 €</div><p>Sin límite de tiempo.</p></div>
+      </div>
+      <div class="box p rv">
+        <h3>Premium</h3>
+        <ul>
+          <li>Fichas y especies ilimitadas</li>
+          <li>Todas las crías de una puesta de una vez</li>
+          <li>Etiquetas QR para imprimir para tus botes</li>
+          <li>Exportación del registro (CSV)</li>
+          <li>Colección familiar, gestionada en común</li>
+          <li>En familia de Apple, hasta 6 personas</li>
+        </ul>
+        <div class="plans">
+          <div class="y"><p><b>Anual</b>, una semana de prueba gratis</p><div class="big">14,99 € al año</div><p>Es decir, 1,25 € al mes.</p></div>
+          <div><p><b>Mensual</b></p><div class="big">2,49 €</div><p>Al mes. Cancela cuando quieras.</p></div>
+        </div>
+        <p class="fine">¿Prefieres pagar una sola vez? Premium de por vida: 69,99 €.</p>
+      </div>
+    </div>
+    <p class="fine g">Aviso dos días antes de que acabe la prueba. Cancela cuando quieras. Sin Premium, tus fichas siguen editables. Precios en euros: el App Store muestra el precio de tu país.</p>
+  </div>
+</section>
+
+<section class="band soft" id="questions">
+  <div class="wrap">
+    <h2 class="mid rv">Tus preguntas</h2>
+    <div class="faq">
+      <details open><summary><h3>¿Qué es Jumping Spider Care?</h3></summary><p>Una app para iPhone, iPad y Mac para quienes crían arañas saltarinas, sobre todo <i>Phidippus regius</i>. Reúne un registro de cría, recordatorios de cuidados, un diagnóstico de los problemas frecuentes y una guía basada en la ciencia.</p></details>
+      <details><summary><h3>¿La app es gratuita?</h3></summary><p>Sí. La guía, el diagnóstico, los recordatorios y la sincronización con iCloud son gratuitos, con 10 fichas de 3 especies. Premium, opcional, quita esos límites.</p></details>
+      <details><summary><h3>¿Qué especies incluye?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> y <i>Hyllus walckenaeri</i>, además de seis tarántulas del género <i>Typhochlaena</i>. También puedes añadir otros géneros y especies.</p></details>
+      <details><summary><h3>¿Por qué mi araña saltarina ya no come?</h3></summary><p>Casi siempre es normal: se acerca una muda (premuda) o la araña simplemente no tiene hambre. En cambio, un abdomen arrugado o muy pequeño es una señal que hay que tomar en serio; la pestaña Diagnóstico de la app trata cada caso.</p></details>
+      <details><summary><h3>¿Necesito una cuenta?</h3></summary><p>No. Sin cuenta, sin anuncios y sin rastreo. Tus fichas se quedan en tu dispositivo y, si activas la sincronización, en tu iCloud privado.</p></details>
+      <details><summary><h3>¿Puedo usar la app en iPhone, iPad y Mac?</h3></summary><p>Sí. Activa la sincronización con iCloud en Ajustes › Almacenamiento en cada dispositivo conectado con la misma Cuenta de Apple. Es gratis.</p></details>
+      <details><summary><h3>¿Pueden varias personas cuidar la misma colección?</h3></summary><p>Sí, con la colección familiar de Premium. Invitas a alguien, que puede ver las fichas o también gestionarlas, y recibe Premium mientras forme parte de ella.</p></details>
+      <details><summary><h3>¿Cómo cedo una araña con su historial?</h3></summary><p>En la ficha, toca «Transferir ficha…» y envía el archivo por AirDrop, Mensajes o correo. El nuevo criador lo abre en la app y recibe la foto y todo el historial. Es gratis.</p></details>
+      <details><summary><h3>¿Qué pasa si dejo Premium?</h3></summary><p>Todas tus fichas siguen visibles y editables. Solo no puedes añadir más allá del límite gratuito.</p></details>
+      <details><summary><h3>¿La app sustituye al veterinario?</h3></summary><p>No. El contenido es solo informativo. Para la salud de un animal, consulta a un veterinario o a un especialista.</p></details>
+    </div>
+    <p class="fine g">¿Más preguntas? Consulta la página de <a href="support.html">Soporte</a>.</p>
+  </div>
+</section>
+
+<section class="hero end">
+  <h2>Una araña bien cuidada.</h2>
+  <p class="lead">Gratis en iPhone, iPad y Mac.</p>
+  <div class="row"><a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Descargar en el App Store</a></div>
+  <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Información"><a href="support.html">Soporte</a><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones de uso</a><a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></nav>
+    <p>Jumping Spider Care está desarrollada en Suiza por Yannick Berthoud, Rue du Clédard 1, 1740 Neyruz. El contenido es solo informativo y no sustituye el consejo de un especialista.</p>
+    <p>Apple, iPhone, iPad, Mac, iCloud y App Store son marcas de Apple Inc.</p>
+    <nav class="langs" aria-label="Idioma"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="./" lang="es" hreflang="es" aria-current="page">Español</a></nav>
+    <p>© 2026 Yannick Berthoud</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('anim');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+  document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>

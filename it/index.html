@@ -2,38 +2,391 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Informazioni legali e supporto dell’app Regius.">
-<title>Regius — informazioni legali e supporto</title>
-<link rel="stylesheet" href="../style.css">
-<link rel="alternate" hreflang="fr" href="../index.html">
-<link rel="alternate" hreflang="en" href="../en/index.html">
-<link rel="alternate" hreflang="de" href="../de/index.html">
-<link rel="alternate" hreflang="it" href="../it/index.html">
-<link rel="alternate" hreflang="es" href="../es/index.html">
-<link rel="alternate" hreflang="x-default" href="../index.html">
+<meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<title>Jumping Spider Care: l’app d’allevamento per ragni saltatori</title>
+<meta name="description" content="App per iPhone, iPad e Mac per allevare Phidippus regius e altri ragni saltatori: le cure di oggi, un registro di pasti e mute, una diagnosi per urgenza e una guida basata sulla scienza. Gratuita, senza account.">
+<meta name="apple-itunes-app" content="app-id=6845608621">
+<link rel="canonical" href="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
+<link rel="alternate" hreflang="fr" href="https://goldmacaw.github.io/PhidippusRegiusApp/">
+<link rel="alternate" hreflang="en" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
+<link rel="alternate" hreflang="de" href="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
+<link rel="alternate" hreflang="it" href="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
+<link rel="alternate" hreflang="es" href="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
+<link rel="alternate" hreflang="x-default" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../home.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jumping Spider Care">
+<meta property="og:title" content="Jumping Spider Care: l’app d’allevamento per ragni saltatori">
+<meta property="og:description" content="Le cure di oggi, un registro di pasti e mute, una diagnosi e una guida basata sulla scienza per Phidippus regius e altri ragni saltatori. Gratuita su iPhone, iPad e Mac.">
+<meta property="og:url" content="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Primo piano di un ragno saltatore, Phidippus regius">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app",
+   "name": "Jumping Spider Care",
+   "description": "App d’allevamento per Phidippus regius e altri ragni saltatori: le cure di oggi, un registro di pasti, mute e bozzoli, una diagnosi ordinata per urgenza e una guida basata sulla scienza.",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
+   "url": "https://goldmacaw.github.io/PhidippusRegiusApp/it/",
+   "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621",
+   "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png",
+   "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/it/elevage-light-880.webp",
+   "inLanguage": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+   ],
+   "isAccessibleForFree": true,
+   "author": {
+    "@type": "Person",
+    "name": "Yannick Berthoud"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Versione gratuita",
+     "price": "0",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium annuale",
+     "price": "14.99",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium mensile",
+     "price": "2.49",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Premium a vita",
+     "price": "69.99",
+     "priceCurrency": "EUR"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Che cos’è Jumping Spider Care?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un’app per iPhone, iPad e Mac per chi alleva ragni saltatori, in particolare Phidippus regius. Riunisce un registro d’allevamento, promemoria di cura, una diagnosi dei problemi frequenti e una guida basata sulla scienza."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’app è gratuita?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. La guida, la diagnosi, i promemoria e la sincronizzazione iCloud sono gratuiti, con 10 schede di 3 specie. Premium, facoltativo, toglie questi limiti."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quali specie sono incluse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi e Hyllus walckenaeri, più sei tarantole del genere Typhochlaena. Puoi anche aggiungere tu altri generi e specie."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Perché il mio ragno saltatore non mangia più?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il più delle volte è normale: si avvicina una muta (premuta) o il ragno semplicemente non ha fame. Un addome raggrinzito o molto piccolo, invece, va preso sul serio; la scheda Diagnosi dell’app tratta ogni caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Serve un account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Nessun account, nessuna pubblicità, nessun tracciamento. Le tue schede restano sul tuo dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso usare l’app su iPhone, iPad e Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. Attiva la sincronizzazione iCloud in Impostazioni › Archiviazione su ogni dispositivo collegato allo stesso Account Apple. È gratuita."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Più persone possono seguire lo stesso allevamento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, con l’allevamento di famiglia di Premium. Inviti una persona, che può consultare le schede o anche gestirle, e riceve Premium finché ne fa parte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come cedo un ragno con la sua storia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nella scheda, tocca « Trasferisci la scheda… » e invia il file con AirDrop, Messaggi o e-mail. Il nuovo allevatore lo apre nell’app e ritrova la foto e tutta la storia. È gratuito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cosa succede se interrompo Premium?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tutte le tue schede restano consultabili e modificabili. Semplicemente non puoi aggiungerne oltre il limite gratuito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L’app sostituisce il veterinario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. I contenuti sono solo informativi. Per la salute di un animale, rivolgiti a un veterinario o a uno specialista."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<div class="page">
-  <header class="top">
-    <a class="brand" href="index.html">Regius</a>
-    <nav class="lang" aria-label="Lingua"><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../en/index.html" hreflang="en" lang="en">English</a> <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> <span aria-current="true">Italiano</span> <a href="../es/index.html" hreflang="es" lang="es">Español</a></nav>
-  </header>
+<a class="skip" href="#content">Vai al contenuto</a>
 
-  <main>
-    <h1>Regius</h1>
-    <p class="updated">Ultimo aggiornamento: 10 dicembre 2026</p>
-    <p>Regius è un’app iOS che unisce una guida scientifica sul ragno saltatore <i>Phidippus regius</i> e uno strumento per seguire il proprio allevamento. I tuoi dati restano sul tuo dispositivo.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="../img/icon-256.png" width="34" height="34" alt="">Jumping Spider Care</a>
+    <nav aria-label="Sezioni"><a href="#features">Funzioni</a><a href="#pricing">Prezzi</a><a href="#questions">Domande</a></nav>
+    <a class="btn s" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Scarica</a>
+  </div>
+</header>
 
-    <ul class="cards">
-      <li><a href="privacy.html"><strong>Informativa sulla privacy</strong><span>Quali dati, dove sono conservati, i tuoi diritti.</span></a></li>
-      <li><a href="terms.html"><strong>Condizioni d’uso</strong><span>Uso dell’app, limiti dei contenuti, proprietà intellettuale.</span></a></li>
-      <li><a href="support.html"><strong>Supporto</strong><span>Contatto e domande frequenti.</span></a></li>
-    </ul>
-  </main>
+<main id="content">
 
-  <footer>Regius · Yannick Berthoud, Rue du Clédard 1, 1740 Neyruz, Svizzera · <a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></footer>
+<section class="hero" id="top">
+  <p class="kicker">Per iPhone, iPad e Mac</p>
+  <h1>Le cure giuste.<br>Al momento giusto.</h1>
+  <p class="lead">L’app d’allevamento per ragni saltatori.</p>
+  <div class="row">
+    <a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Scarica su App Store</a>
+  </div>
+  <small>Gratuita · Senza account · Senza pubblicità</small>
+  <div class="stage">
+    <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
+    <div class="ph l"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/guide-dark-440.webp 440w, ../img/it/guide-dark-880.webp 880w" sizes="260px"><img src="../img/it/guide-light-880.webp" srcset="../img/it/guide-light-440.webp 440w, ../img/it/guide-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="La Guida dell’app, con il capitolo in evidenza sulla vista"></picture></div>
+    <div class="ph"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/elevage-dark-440.webp 440w, ../img/it/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/it/elevage-light-880.webp" srcset="../img/it/elevage-light-440.webp 440w, ../img/it/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" alt="Allevamento: un pasto da dare oggi a Bahia con il pulsante Fatto, poi i sei ragni dell’allevamento" fetchpriority="high"></picture></div>
+    <div class="ph r"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/fiche-dark-440.webp 440w, ../img/it/fiche-dark-880.webp 880w" sizes="260px"><img src="../img/it/fiche-light-880.webp" srcset="../img/it/fiche-light-440.webp 440w, ../img/it/fiche-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="Scheda di Bahia, femmina adulta, con i pulsanti per pasto, muta, acqua e altro"></picture></div>
+  </div>
+</section>
+
+<section class="band intro">
+  <div class="wrap mid">
+    <h2 class="rv">Un ragno saltatore non ti dice cosa non va.</h2>
+    <p class="lead rv">Ecco cosa preoccupa di più gli allevatori, e cosa cambia l’app.</p>
+  </div>
+</section>
+
+<div id="features">
+
+<section class="feat t-moss">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« Ho di nuovo dimenticato di nutrirlo. »</p>
+      <h2>L’app ti dice chi nutrire oggi.</h2>
+      <p>Un promemoria al momento giusto. Un tocco: « Fatto ».</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/elevage-dark-440.webp 440w, ../img/it/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/it/elevage-light-880.webp" srcset="../img/it/elevage-light-440.webp 440w, ../img/it/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Sezione Oggi dell’allevamento: un pasto da dare a Bahia con il pulsante Fatto"></picture></div>
+  </div>
+</section>
+<section class="feat t-apricot">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« Quand’era la sua ultima muta? »</p>
+      <h2>Tutta la sua storia, a colpo d’occhio.</h2>
+      <p>Pasti, mute, rifiuti e bozzoli, ognuno con la sua data.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/fiche-dark-440.webp 440w, ../img/it/fiche-dark-880.webp 880w" sizes="320px"><img src="../img/it/fiche-light-880.webp" srcset="../img/it/fiche-light-440.webp 440w, ../img/it/fiche-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Scheda di Bahia: foto, pulsanti per pasto, muta, acqua e altro, e un suggerimento di pasto"></picture></div>
+  </div>
+</section>
+<section class="feat t-iris">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« Rifiuta la sua mosca da 5 giorni. »</p>
+      <h2>Premuta o problema? Ora hai dei riferimenti.</h2>
+      <p>Nessun promemoria di pasto durante la premuta. L’app segnala i rifiuti che durano.</p>
+    </div>
+    <div class="ph peek low rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/diagnostic-dark-440.webp 440w, ../img/it/diagnostic-dark-880.webp 880w" sizes="320px"><img src="../img/it/diagnostic-light-880.webp" srcset="../img/it/diagnostic-light-440.webp 440w, ../img/it/diagnostic-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Scheda Diagnosi: il rifiuto del cibo, quasi sempre una muta in arrivo o un ragno senza fame"></picture></div>
+  </div>
+</section>
+<section class="feat t-alert">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« È bloccato nella muta. Che faccio? »</p>
+      <h2>I gesti giusti, subito.</h2>
+      <p>Segni, cause e cosa fare, ordinati per urgenza.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/probleme-dark-440.webp 440w, ../img/it/probleme-dark-880.webp 880w" sizes="320px"><img src="../img/it/probleme-light-880.webp" srcset="../img/it/probleme-light-440.webp 440w, ../img/it/probleme-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Pagina di un problema di muta difficile, segnato come urgente, con i segni e le cause possibili"></picture></div>
+  </div>
+</section>
+<section class="feat t-water">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« Sui forum, ognuno dice il contrario. »</p>
+      <h2>Una guida fondata sulla scienza.</h2>
+      <p>36 capitoli, con le loro fonti.</p>
+    </div>
+    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/guide-dark-440.webp 440w, ../img/it/guide-dark-880.webp 880w" sizes="320px"><img src="../img/it/guide-light-880.webp" srcset="../img/it/guide-light-440.webp 440w, ../img/it/guide-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Guida: i tutorial sull’app e il capitolo in evidenza sulla vista"></picture></div>
+  </div>
+</section>
+<section class="feat t-stone wide">
+  <div class="wrap">
+    <div class="tx rv">
+      <p class="tag">« Un quaderno, un foglio di calcolo e il resto a memoria. »</p>
+      <h2>Tutto in un solo posto. Su tutti i tuoi dispositivi.</h2>
+      <p>iPhone, iPad e Mac, sincronizzati con iCloud, gratis.</p>
+    </div>
+    <div class="pad rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/it/ipad-dark-720.webp 720w, ../img/it/ipad-dark-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px"><img src="../img/it/ipad-light-1440.webp" srcset="../img/it/ipad-light-720.webp 720w, ../img/it/ipad-light-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px" width="1440" height="1920" loading="lazy" alt="L’app su iPad: l’allevamento a sinistra e la scheda di Bahia aperta a destra"></picture></div>
+  </div>
+</section>
+
 </div>
+
+<section class="band">
+  <div class="wrap mid">
+    <p class="tag t-plain rv">« Sembra complicato. »</p>
+    <h2 class="rv">Pronto in 3 passi.</h2>
+    <ol class="steps">
+      <li class="rv"><h3>Aggiungi il tuo ragno</h3></li>
+      <li class="rv"><h3>Tocca « Fatto »</h3></li>
+      <li class="rv"><h3>Segui i promemoria</h3></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band velvet">
+  <div class="wrap mid">
+    <p class="tag t-plain rv">« Un altro account da creare? »</p>
+    <h2 class="rv">No. I tuoi dati restano con te.</h2>
+    <p class="lead rv">Lo sviluppatore non vede nulla di ciò che inserisci.</p>
+    <div class="facts">
+      <div class="rv"><h3>Nessun account</h3></div>
+      <div class="rv"><h3>Niente pubblicità, niente tracciamento</h3></div>
+      <div class="rv"><h3>Sul tuo dispositivo e nel tuo iCloud</h3></div>
+      <div class="rv"><h3>« Dati non raccolti »</h3></div>
+    </div>
+    <p class="more"><a href="privacy.html">Leggi l’informativa sulla privacy</a></p>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="mid">
+      <p class="tag t-plain rv">« Un altro abbonamento? »</p>
+      <h2 class="rv">L’essenziale è gratis. Per sempre.</h2>
+      <p class="lead rv">Premium, per i grandi allevamenti. Disponibile anche con un unico acquisto a vita.</p>
+    </div>
+    <div class="price">
+      <div class="box rv">
+        <h3>Gratis</h3>
+        <ul>
+          <li>Tutta la guida e la diagnosi</li>
+          <li>Le cure di oggi e i promemoria</li>
+          <li>La sincronizzazione iCloud</li>
+          <li>Il trasferimento delle schede a un altro allevatore</li>
+          <li>10 schede, di 3 specie</li>
+        </ul>
+        <div class="amt"><div class="big">0 €</div><p>Senza limiti di tempo.</p></div>
+      </div>
+      <div class="box p rv">
+        <h3>Premium</h3>
+        <ul>
+          <li>Schede e specie illimitate</li>
+          <li>Tutti gli sling di una covata in una volta</li>
+          <li>Etichette QR da stampare per i contenitori</li>
+          <li>Esportazione del diario (CSV)</li>
+          <li>Allevamento di famiglia, gestito insieme</li>
+          <li>In famiglia di Apple, fino a 6 persone</li>
+        </ul>
+        <div class="plans">
+          <div class="y"><p><b>Annuale</b>, una settimana di prova gratuita</p><div class="big">14,99 € all’anno</div><p>Cioè 1,25 € al mese.</p></div>
+          <div><p><b>Mensile</b></p><div class="big">2,49 €</div><p>Al mese. Disdici quando vuoi.</p></div>
+        </div>
+        <p class="fine">Preferisci pagare una volta sola? Premium a vita: 69,99 €.</p>
+      </div>
+    </div>
+    <p class="fine g">Promemoria due giorni prima della fine della prova. Disdici quando vuoi. Senza Premium, le tue schede restano modificabili. Prezzi in euro: App Store mostra il prezzo del tuo paese.</p>
+  </div>
+</section>
+
+<section class="band soft" id="questions">
+  <div class="wrap">
+    <h2 class="mid rv">Le tue domande</h2>
+    <div class="faq">
+      <details open><summary><h3>Che cos’è Jumping Spider Care?</h3></summary><p>Un’app per iPhone, iPad e Mac per chi alleva ragni saltatori, in particolare <i>Phidippus regius</i>. Riunisce un registro d’allevamento, promemoria di cura, una diagnosi dei problemi frequenti e una guida basata sulla scienza.</p></details>
+      <details><summary><h3>L’app è gratuita?</h3></summary><p>Sì. La guida, la diagnosi, i promemoria e la sincronizzazione iCloud sono gratuiti, con 10 schede di 3 specie. Premium, facoltativo, toglie questi limiti.</p></details>
+      <details><summary><h3>Quali specie sono incluse?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> e <i>Hyllus walckenaeri</i>, più sei tarantole del genere <i>Typhochlaena</i>. Puoi anche aggiungere tu altri generi e specie.</p></details>
+      <details><summary><h3>Perché il mio ragno saltatore non mangia più?</h3></summary><p>Il più delle volte è normale: si avvicina una muta (premuta) o il ragno semplicemente non ha fame. Un addome raggrinzito o molto piccolo, invece, va preso sul serio; la scheda Diagnosi dell’app tratta ogni caso.</p></details>
+      <details><summary><h3>Serve un account?</h3></summary><p>No. Nessun account, nessuna pubblicità, nessun tracciamento. Le tue schede restano sul tuo dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato.</p></details>
+      <details><summary><h3>Posso usare l’app su iPhone, iPad e Mac?</h3></summary><p>Sì. Attiva la sincronizzazione iCloud in Impostazioni › Archiviazione su ogni dispositivo collegato allo stesso Account Apple. È gratuita.</p></details>
+      <details><summary><h3>Più persone possono seguire lo stesso allevamento?</h3></summary><p>Sì, con l’allevamento di famiglia di Premium. Inviti una persona, che può consultare le schede o anche gestirle, e riceve Premium finché ne fa parte.</p></details>
+      <details><summary><h3>Come cedo un ragno con la sua storia?</h3></summary><p>Nella scheda, tocca « Trasferisci la scheda… » e invia il file con AirDrop, Messaggi o e-mail. Il nuovo allevatore lo apre nell’app e ritrova la foto e tutta la storia. È gratuito.</p></details>
+      <details><summary><h3>Cosa succede se interrompo Premium?</h3></summary><p>Tutte le tue schede restano consultabili e modificabili. Semplicemente non puoi aggiungerne oltre il limite gratuito.</p></details>
+      <details><summary><h3>L’app sostituisce il veterinario?</h3></summary><p>No. I contenuti sono solo informativi. Per la salute di un animale, rivolgiti a un veterinario o a uno specialista.</p></details>
+    </div>
+    <p class="fine g">Altre domande? Vedi la pagina <a href="support.html">Supporto</a>.</p>
+  </div>
+</section>
+
+<section class="hero end">
+  <h2>Un ragno ben seguito.</h2>
+  <p class="lead">Gratis su iPhone, iPad e Mac.</p>
+  <div class="row"><a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Scarica su App Store</a></div>
+  <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Informazioni"><a href="support.html">Supporto</a><a href="privacy.html">Privacy</a><a href="terms.html">Condizioni d’uso</a><a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></nav>
+    <p>Jumping Spider Care è sviluppata in Svizzera da Yannick Berthoud, Rue du Clédard 1, 1740 Neyruz. I contenuti sono solo informativi e non sostituiscono il parere di uno specialista.</p>
+    <p>Apple, iPhone, iPad, Mac, iCloud e App Store sono marchi di Apple Inc.</p>
+    <nav class="langs" aria-label="Lingua"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="./" lang="it" hreflang="it" aria-current="page">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a></nav>
+    <p>© 2026 Yannick Berthoud</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('anim');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+  document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>
