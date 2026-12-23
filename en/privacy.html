@@ -41,7 +41,8 @@
     <ul>
       <li>records of your spiders (name, code, locality, instar, sex, origin, notes…);</li>
       <li>the care log (feedings, molts, misting, maintenance, pairings, egg sacs, departures from the collection…);</li>
-      <li>photos that you choose yourself from your photo library or take with the camera;</li>
+      <li>photos that you choose yourself from your photo library;</li>
+      <li>the name of a spider’s original breeder or new owner, if you enter it;</li>
       <li>the keeper name you enter in the settings.</li>
     </ul>
     <p>This data is stored <strong>on your device</strong>, in the app’s own storage. If you turn on iCloud sync or the family collection, it is also copied to iCloud, on an Apple Account (see section 5). The developer has no access to it and never receives it. It is used only to run the app for you (displaying your records, computing care reminders).</p>
@@ -49,6 +50,12 @@
 
     <h3>Photos</h3>
     <p>The app only accesses the photos you explicitly select, at the moment you select them. It does not browse your photo library. A copy of the chosen photo is saved in the app, on your device (and in iCloud if sync is on).</p>
+
+    <h3>Camera</h3>
+    <p>The camera is used only to scan the QR code of a clutch, when you open the scanner. iOS asks for your permission first. The image is analyzed on your device: no photo or video is saved or sent. Without this permission, the rest of the app works normally.</p>
+
+    <h3>Contacts</h3>
+    <p>To enter a breeder or a new owner, you can type the name or choose it from your contacts. The picker is Apple’s: the app has no access to your address book and only receives the contact you tap. It saves only that person’s name (or their company’s), never a phone number, address or email. The name is part of the record, so it is included in iCloud sync, the family collection and the files you export.</p>
 
     <h3>Notifications</h3>
     <p>Care reminders (feeding, end of molt, misting, etc.) are <strong>local</strong> notifications: they are scheduled and shown by your device, without any server. You can turn them off in the app or in iOS Settings. If iCloud sync is on, Apple also sends the app silent notifications, which you do not see, to signal that a record changed on another device.</p>
@@ -90,7 +97,7 @@
     <p>The only intermediaries are those you choose to use yourself: Apple (App Store, and iCloud if you turn on sync or the family collection), the service you use to share a <code>.regius</code> file, and the email provider (Apple, iCloud Mail) hosting the support mailbox if you write to the developer. In a family collection, shared data is visible to the people the owner has invited.</p>
 
     <h2 id="website">9. This website</h2>
-    <p>This site is hosted free of charge by GitHub Pages (GitHub, Inc., United States). It uses no cookies, audience measurement or external fonts. Only the clutch QR code page (<code>lot/</code>) contains a short script: it reads the clutch details written in the link, directly in your browser; the part of the link that holds them (after “#”) is not sent to the server. Like any host, GitHub may log visitors’ IP addresses for the security of the service. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+    <p>This site is hosted free of charge by GitHub Pages (GitHub, Inc., United States). It uses no cookies, audience measurement or external fonts. Two pages contain a short script that runs in your browser: the clutch QR code page (<code>lot/</code>) reads the clutch details, and the family collection invitation page (<code>invite/</code>) reads the name of the collection, the rights offered and the iCloud sharing link. These details are written in the link, after the “#” sign: that part is not sent to the server, and the script passes it on to no one. When you tap the button to join the collection, Apple’s link (icloud.com) opens. Like any host, GitHub may log visitors’ IP addresses for the security of the service. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 
     <h2 id="rights">10. Your rights</h2>
     <p>Under the FADP and, where applicable, the GDPR, you may ask the developer for:</p>

@@ -41,7 +41,8 @@
     <ul>
       <li>las fichas de tus arañas (nombre, código, localidad, estadio, sexo, procedencia, notas…);</li>
       <li>el registro de cuidados (comidas, mudas, pulverizaciones, limpieza, apareamientos, ootecas, salidas de la colección…);</li>
-      <li>fotos que eliges tú mismo de tu fototeca o tomas con la cámara;</li>
+      <li>fotos que eliges tú mismo de tu fototeca;</li>
+      <li>el nombre del criador de origen o de quien adquiere una araña, si lo indicas;</li>
       <li>el nombre de criador que indicas en los ajustes.</li>
     </ul>
     <p>Estos datos se guardan <strong>en tu dispositivo</strong>, en el espacio reservado a la app. Si activas la sincronización con iCloud o la colección familiar, también se copian en iCloud, en una cuenta de Apple (consulta la sección 5). El desarrollador no tiene acceso a ellos y nunca los recibe. Solo sirven para que la app funcione para ti (mostrar tus fichas, calcular los recordatorios de cuidados).</p>
@@ -49,6 +50,12 @@
 
     <h3>Fotos</h3>
     <p>La app solo accede a las fotos que seleccionas expresamente, en el momento en que lo haces. No recorre tu fototeca. Se guarda una copia de la foto elegida en la app, en tu dispositivo (y en iCloud si la sincronización está activada).</p>
+
+    <h3>Cámara</h3>
+    <p>La cámara solo sirve para escanear el QR de una puesta, cuando abres el escáner. iOS te pide permiso antes. La imagen se analiza en tu dispositivo: no se guarda ni se envía ninguna foto ni vídeo. Sin este permiso, el resto de la app funciona con normalidad.</p>
+
+    <h3>Contactos</h3>
+    <p>Para indicar un criador o la persona que adquiere una araña, puedes escribir su nombre o elegirlo en tus contactos. El selector es el de Apple: la app no accede a tu agenda y solo recibe el contacto que tocas. Guarda únicamente su nombre (o el de su empresa), nunca su número, dirección ni correo. Ese nombre forma parte de la ficha, por lo que también se incluye en la sincronización con iCloud, la colección familiar y los archivos que exportas.</p>
 
     <h3>Notificaciones</h3>
     <p>Los recordatorios de cuidados (comida, fin del reposo tras la muda, pulverización, etc.) son notificaciones <strong>locales</strong>: tu dispositivo las programa y las muestra, sin pasar por ningún servidor. Puedes desactivarlas en la app o en los Ajustes de iOS. Si la sincronización con iCloud está activada, Apple también envía a la app notificaciones silenciosas, que no ves, para avisar de que una ficha ha cambiado en otro dispositivo.</p>
@@ -90,7 +97,7 @@
     <p>Los únicos intermediarios son los que usas tú mismo: Apple (App Store, e iCloud si activas la sincronización o la colección familiar), el servicio con el que compartes un archivo <code>.regius</code> y el proveedor de correo electrónico (Apple, iCloud Mail) que aloja el buzón del soporte si escribes al desarrollador. En una colección familiar, los datos compartidos son visibles para las personas que el propietario ha invitado.</p>
 
     <h2 id="sitio">9. Este sitio web</h2>
-    <p>Este sitio está alojado gratuitamente en GitHub Pages (GitHub, Inc., Estados Unidos). No usa cookies, herramientas de medición de audiencia ni fuentes externas. Solo la página de los QR de puesta (<code>lot/</code>) contiene un breve script: lee los datos de la puesta escritos en el enlace, directamente en tu navegador; la parte del enlace que los contiene (después de «#») no se envía al servidor. Como cualquier proveedor de alojamiento, GitHub puede registrar la dirección IP de los visitantes por la seguridad del servicio. Consulta la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p>
+    <p>Este sitio está alojado gratuitamente en GitHub Pages (GitHub, Inc., Estados Unidos). No usa cookies, herramientas de medición de audiencia ni fuentes externas. Dos páginas contienen un breve script que se ejecuta en tu navegador: la página de los QR de puesta (<code>lot/</code>) lee los datos de la puesta, y la página de invitación a una colección familiar (<code>invite/</code>) lee el nombre de la colección, los permisos ofrecidos y el enlace para compartir de iCloud. Estos datos están escritos en el enlace, después del signo «#»: esa parte no se envía al servidor y el script no la transmite a nadie. Cuando tocas el botón para unirte a la colección, se abre el enlace de Apple (icloud.com). Como cualquier proveedor de alojamiento, GitHub puede registrar la dirección IP de los visitantes por la seguridad del servicio. Consulta la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>.</p>
 
     <h2 id="derechos">10. Tus derechos</h2>
     <p>Según la LPD y, en su caso, el RGPD, puedes pedir al desarrollador:</p>

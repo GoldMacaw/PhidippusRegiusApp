@@ -40,7 +40,8 @@
     <ul>
       <li>les fiches de vos araignées (nom, code, localité, stade, sexe, provenance, notes…) ;</li>
       <li>le journal de soins (repas, mues, brumisation, entretien, accouplements, cocons, sorties d’élevage…) ;</li>
-      <li>des photos, que vous choisissez vous-même dans votre photothèque ou prenez avec l’appareil photo ;</li>
+      <li>des photos que vous choisissez vous-même dans votre photothèque ;</li>
+      <li>le nom de l’éleveur d’origine ou de l’acquéreur d’une araignée, si vous l’indiquez ;</li>
       <li>le nom d’éleveur que vous indiquez dans les réglages.</li>
     </ul>
     <p>Ces données sont stockées <strong>sur votre appareil</strong>, dans l’espace réservé à l’app. Si vous activez la synchronisation iCloud ou l’élevage familial, elles sont aussi copiées dans iCloud, sur un compte Apple (voir section 5). Le développeur n’y a pas accès et ne les reçoit jamais. Elles ne sont utilisées que pour faire fonctionner l’app chez vous (afficher vos fiches, calculer les rappels de soins).</p>
@@ -48,6 +49,12 @@
 
     <h3>Photos</h3>
     <p>L’app n’accède qu’aux photos que vous sélectionnez explicitement, au moment où vous le faites. Elle ne parcourt pas votre photothèque. Une copie de la photo choisie est enregistrée dans l’app, sur votre appareil (et dans iCloud si la synchronisation est activée).</p>
+
+    <h3>Appareil photo</h3>
+    <p>L’appareil photo ne sert qu’à scanner le QR d’un lot d’araignées, quand vous ouvrez le scanner. iOS vous demande d’abord l’autorisation. L’image est analysée sur votre appareil : aucune photo ni vidéo n’est enregistrée ou envoyée. Sans cette autorisation, le reste de l’app fonctionne normalement.</p>
+
+    <h3>Contacts</h3>
+    <p>Pour indiquer un éleveur ou un acquéreur, vous pouvez écrire son nom ou le choisir dans vos contacts. Le sélecteur est celui d’Apple : l’app n’accède pas à votre carnet d’adresses et ne reçoit que le contact que vous touchez. Elle n’enregistre que son nom (ou celui de son entreprise), jamais son numéro, son adresse ni son e-mail. Ce nom fait partie de la fiche : il suit donc la synchronisation iCloud, l’élevage familial et les fichiers que vous exportez.</p>
 
     <h3>Notifications</h3>
     <p>Les rappels de soins (repas, fin de mue, brumisation, etc.) sont des notifications <strong>locales</strong> : elles sont programmées et affichées par votre appareil, sans passer par un serveur. Vous pouvez les désactiver dans l’app ou dans les Réglages d’iOS. Si la synchronisation iCloud est activée, Apple envoie aussi à l’app des notifications silencieuses, invisibles pour vous, pour signaler qu’une fiche a changé sur un autre appareil.</p>
@@ -89,7 +96,7 @@
     <p>Les seuls intermédiaires sont ceux que vous utilisez vous-même : Apple (App Store, et iCloud si vous activez la synchronisation ou l’élevage familial), le service par lequel vous partagez un fichier <code>.regius</code>, et le fournisseur de messagerie électronique (Apple, iCloud Mail) qui héberge la boîte du support si vous écrivez au développeur. Dans un élevage familial, les données partagées sont visibles par les personnes que le propriétaire a invitées.</p>
 
     <h2 id="site">9. Ce site web</h2>
-    <p>Ce site est hébergé gratuitement par GitHub Pages (GitHub, Inc., États-Unis). Il n’utilise ni cookie, ni outil de mesure d’audience, ni police externe. Seule la page des QR de lot (<code>lot/</code>) contient un court script : il lit les informations du lot inscrites dans le lien, directement dans votre navigateur ; la partie du lien qui les contient (après « # ») n’est pas envoyée au serveur. Comme tout hébergeur, GitHub peut enregistrer l’adresse IP des visiteurs dans ses journaux techniques, pour la sécurité du service. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
+    <p>Ce site est hébergé gratuitement par GitHub Pages (GitHub, Inc., États-Unis). Il n’utilise ni cookie, ni outil de mesure d’audience, ni police externe. Deux pages contiennent un court script, qui s’exécute dans votre navigateur : la page des QR de lot (<code>lot/</code>) lit les informations du lot, et la page d’invitation à un élevage familial (<code>invite/</code>) lit le nom de l’élevage, les droits proposés et le lien de partage iCloud. Ces informations sont inscrites dans le lien, après le signe « # » : cette partie n’est pas envoyée au serveur, et le script ne la transmet à personne. Quand vous touchez le bouton pour rejoindre l’élevage, le lien d’Apple (icloud.com) s’ouvre. Comme tout hébergeur, GitHub peut enregistrer l’adresse IP des visiteurs dans ses journaux techniques, pour la sécurité du service. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
 
     <h2 id="droits">10. Vos droits</h2>
     <p>Selon la LPD et, le cas échéant, le RGPD, vous pouvez demander au développeur :</p>

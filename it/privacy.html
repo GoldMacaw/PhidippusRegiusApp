@@ -41,7 +41,8 @@
     <ul>
       <li>le schede dei tuoi ragni (nome, codice, località, stadio, sesso, provenienza, note…);</li>
       <li>il registro delle cure (pasti, mute, nebulizzazioni, pulizia, accoppiamenti, ovisacchi, uscite dall’allevamento…);</li>
-      <li>foto che scegli tu stesso dalla tua libreria o scatti con la fotocamera;</li>
+      <li>foto che scegli tu stesso dalla tua libreria;</li>
+      <li>il nome dell’allevatore di origine o di chi acquisisce un ragno, se lo indichi;</li>
       <li>il nome di allevatore che indichi nelle impostazioni.</li>
     </ul>
     <p>Questi dati sono conservati <strong>sul tuo dispositivo</strong>, nello spazio riservato all’app. Se attivi la sincronizzazione iCloud o l’allevamento di famiglia, sono copiati anche in iCloud, su un Apple Account (vedi sezione 5). Lo sviluppatore non vi ha accesso e non li riceve mai. Servono solo a far funzionare l’app per te (mostrare le tue schede, calcolare i promemoria di cura).</p>
@@ -49,6 +50,12 @@
 
     <h3>Foto</h3>
     <p>L’app accede solo alle foto che selezioni esplicitamente, nel momento in cui lo fai. Non sfoglia la tua libreria. Una copia della foto scelta viene salvata nell’app, sul tuo dispositivo (e in iCloud se la sincronizzazione è attiva).</p>
+
+    <h3>Fotocamera</h3>
+    <p>La fotocamera serve solo a scansionare il QR di una covata, quando apri lo scanner. iOS ti chiede prima l’autorizzazione. L’immagine è analizzata sul tuo dispositivo: nessuna foto né video viene salvato o inviato. Senza questa autorizzazione, il resto dell’app funziona normalmente.</p>
+
+    <h3>Contatti</h3>
+    <p>Per indicare un allevatore o chi acquisisce un ragno, puoi scriverne il nome o sceglierlo dai tuoi contatti. Il selettore è quello di Apple: l’app non accede alla tua rubrica e riceve solo il contatto che tocchi. Salva solo il nome (o quello dell’azienda), mai il numero, l’indirizzo o l’e-mail. Il nome fa parte della scheda: segue quindi la sincronizzazione iCloud, l’allevamento di famiglia e i file che esporti.</p>
 
     <h3>Notifiche</h3>
     <p>I promemoria di cura (pasto, fine del riposo dopo la muta, nebulizzazione, ecc.) sono notifiche <strong>locali</strong>: vengono programmate e mostrate dal tuo dispositivo, senza passare da un server. Puoi disattivarle nell’app o nelle Impostazioni di iOS. Se la sincronizzazione iCloud è attiva, Apple invia inoltre all’app notifiche silenziose, che non vedi, per segnalare che una scheda è cambiata su un altro dispositivo.</p>
@@ -90,7 +97,7 @@
     <p>Gli unici intermediari sono quelli che usi tu stesso: Apple (App Store, e iCloud se attivi la sincronizzazione o l’allevamento di famiglia), il servizio con cui condividi un file <code>.regius</code> e il fornitore di posta elettronica (Apple, iCloud Mail) che ospita la casella del supporto, se scrivi allo sviluppatore. In un allevamento di famiglia, i dati condivisi sono visibili alle persone invitate dal proprietario.</p>
 
     <h2 id="sito">9. Questo sito web</h2>
-    <p>Questo sito è ospitato gratuitamente da GitHub Pages (GitHub, Inc., Stati Uniti). Non usa cookie, strumenti di misurazione del pubblico né caratteri esterni. Solo la pagina dei QR di covata (<code>lot/</code>) contiene un breve script: legge le informazioni della covata scritte nel link, direttamente nel tuo browser; la parte del link che le contiene (dopo «#») non viene inviata al server. Come ogni hosting, GitHub può registrare l’indirizzo IP dei visitatori per la sicurezza del servizio. Vedi la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">dichiarazione sulla privacy di GitHub</a> (in inglese).</p>
+    <p>Questo sito è ospitato gratuitamente da GitHub Pages (GitHub, Inc., Stati Uniti). Non usa cookie, strumenti di misurazione del pubblico né caratteri esterni. Due pagine contengono un breve script, eseguito nel tuo browser: la pagina dei QR di covata (<code>lot/</code>) legge le informazioni della covata, e la pagina di invito a un allevamento di famiglia (<code>invite/</code>) legge il nome dell’allevamento, i diritti proposti e il link di condivisione iCloud. Queste informazioni sono scritte nel link, dopo il segno «#»: quella parte non viene inviata al server e lo script non la trasmette a nessuno. Quando tocchi il pulsante per unirti all’allevamento, si apre il link di Apple (icloud.com). Come ogni hosting, GitHub può registrare l’indirizzo IP dei visitatori per la sicurezza del servizio. Vedi la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">dichiarazione sulla privacy di GitHub</a> (in inglese).</p>
 
     <h2 id="diritti">10. I tuoi diritti</h2>
     <p>Secondo la LPD e, se applicabile, il RGPD, puoi chiedere allo sviluppatore:</p>

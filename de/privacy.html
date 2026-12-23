@@ -41,7 +41,8 @@
     <ul>
       <li>Steckbriefe Ihrer Spinnen (Name, Code, Lokalität, Stadium, Geschlecht, Herkunft, Notizen …);</li>
       <li>das Pflegeprotokoll (Fütterungen, Häutungen, Sprühen, Reinigung, Verpaarungen, Kokons, Abgänge aus dem Bestand …);</li>
-      <li>Fotos, die Sie selbst aus Ihrer Fotomediathek auswählen oder mit der Kamera aufnehmen;</li>
+      <li>Fotos, die Sie selbst aus Ihrer Fotomediathek auswählen;</li>
+      <li>den Namen der ursprünglichen Züchterin oder des ursprünglichen Züchters bzw. der Person, die eine Spinne übernimmt, falls Sie ihn angeben;</li>
       <li>den Haltername, den Sie in den Einstellungen angeben.</li>
     </ul>
     <p>Diese Daten werden <strong>auf Ihrem Gerät</strong> im Speicherbereich der App abgelegt. Wenn Sie die iCloud-Synchronisierung oder den Familienbestand aktivieren, werden sie zusätzlich in iCloud, in einem Apple Account, gespeichert (siehe Abschnitt 5). Der Entwickler hat keinen Zugriff darauf und erhält sie nie. Sie dienen nur dazu, die App für Sie zu betreiben (Anzeige Ihrer Steckbriefe, Berechnung der Pflege-Erinnerungen).</p>
@@ -49,6 +50,12 @@
 
     <h3>Fotos</h3>
     <p>Die App greift nur auf die Fotos zu, die Sie ausdrücklich auswählen, und nur in diesem Moment. Sie durchsucht Ihre Fotomediathek nicht. Eine Kopie des gewählten Fotos wird in der App auf Ihrem Gerät gespeichert (und in iCloud, wenn die Synchronisierung aktiviert ist).</p>
+
+    <h3>Kamera</h3>
+    <p>Die Kamera dient nur dazu, den QR-Code eines Geleges zu scannen, wenn Sie den Scanner öffnen. iOS fragt Sie zuerst um Erlaubnis. Das Bild wird auf Ihrem Gerät ausgewertet: Es wird weder ein Foto noch ein Video gespeichert oder gesendet. Ohne diese Erlaubnis funktioniert der Rest der App normal.</p>
+
+    <h3>Kontakte</h3>
+    <p>Um eine Züchterin, einen Züchter oder eine übernehmende Person anzugeben, können Sie den Namen eintippen oder aus Ihren Kontakten wählen. Die Auswahl stammt von Apple: Die App hat keinen Zugriff auf Ihr Adressbuch und erhält nur den Kontakt, den Sie antippen. Sie speichert nur den Namen (oder den der Firma), nie Telefonnummer, Adresse oder E-Mail. Der Name ist Teil des Steckbriefs und wird daher bei der iCloud-Synchronisierung, im Familienbestand und in exportierten Dateien mitgeführt.</p>
 
     <h3>Mitteilungen</h3>
     <p>Die Pflege-Erinnerungen (Fütterung, Ende der Häutungsruhe, Sprühen usw.) sind <strong>lokale</strong> Mitteilungen: Ihr Gerät plant und zeigt sie an, ohne Server. Sie können sie in der App oder in den iOS-Einstellungen ausschalten. Ist die iCloud-Synchronisierung aktiviert, sendet Apple der App zudem stille, für Sie unsichtbare Mitteilungen, um zu melden, dass sich ein Steckbrief auf einem anderen Gerät geändert hat.</p>
@@ -90,7 +97,7 @@
     <p>Die einzigen Zwischenstellen sind die, die Sie selbst nutzen: Apple (App Store, und iCloud, wenn Sie die Synchronisierung oder den Familienbestand aktivieren), der Dienst, über den Sie eine <code>.regius</code>-Datei weitergeben, und der E-Mail-Anbieter (Apple, iCloud Mail), der das Support-Postfach bereitstellt, wenn Sie dem Entwickler schreiben. In einem Familienbestand sind die geteilten Daten für die von der Inhaberin oder vom Inhaber eingeladenen Personen sichtbar.</p>
 
     <h2 id="website">9. Diese Website</h2>
-    <p>Diese Website wird kostenlos von GitHub Pages (GitHub, Inc., USA) gehostet. Sie verwendet keine Cookies, keine Reichweitenmessung und keine externen Schriften. Nur die Seite der Gelege-QR-Codes (<code>lot/</code>) enthält ein kurzes Skript: Es liest die im Link enthaltenen Angaben zum Gelege direkt in Ihrem Browser; der Teil des Links, der sie enthält (nach „#“), wird nicht an den Server gesendet. Wie jeder Hoster kann GitHub die IP-Adressen der Besucher zur Sicherheit des Dienstes protokollieren. Siehe die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Diese Website wird kostenlos von GitHub Pages (GitHub, Inc., USA) gehostet. Sie verwendet keine Cookies, keine Reichweitenmessung und keine externen Schriften. Zwei Seiten enthalten ein kurzes Skript, das in Ihrem Browser läuft: Die Seite der Gelege-QR-Codes (<code>lot/</code>) liest die Angaben zum Gelege, und die Einladungsseite für einen Familienbestand (<code>invite/</code>) liest den Namen des Bestands, die angebotenen Rechte und den iCloud-Freigabelink. Diese Angaben stehen im Link nach dem Zeichen „#“: Dieser Teil wird nicht an den Server gesendet, und das Skript gibt ihn an niemanden weiter. Wenn Sie auf die Schaltfläche zum Beitreten tippen, öffnet sich der Link von Apple (icloud.com). Wie jeder Hoster kann GitHub die IP-Adressen der Besucher zur Sicherheit des Dienstes protokollieren. Siehe die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
 
     <h2 id="rechte">10. Ihre Rechte</h2>
     <p>Nach dem DSG und gegebenenfalls der DSGVO können Sie vom Entwickler verlangen:</p>
