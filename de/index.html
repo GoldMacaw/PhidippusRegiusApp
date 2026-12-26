@@ -1,392 +1,65 @@
 <!DOCTYPE html>
+
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#F4F1EC" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#141110" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <title>Jumping Spider Care: die Haltungs-App für Springspinnen</title>
-<meta name="description" content="App für iPhone, iPad und Mac zur Haltung von Phidippus regius und anderen Springspinnen: die Pflege von heute, ein Protokoll von Fütterungen und Häutungen, eine Diagnose nach Dringlichkeit und ein fundierter Ratgeber. Kostenlos, ohne Konto.">
-<meta name="apple-itunes-app" content="app-id=6845608621">
-<link rel="canonical" href="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
-<link rel="alternate" hreflang="fr" href="https://goldmacaw.github.io/PhidippusRegiusApp/">
-<link rel="alternate" hreflang="en" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<link rel="alternate" hreflang="de" href="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
-<link rel="alternate" hreflang="it" href="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
-<link rel="alternate" hreflang="es" href="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
-<link rel="alternate" hreflang="x-default" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="stylesheet" href="../home.css">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jumping Spider Care">
-<meta property="og:title" content="Jumping Spider Care: die Haltungs-App für Springspinnen">
-<meta property="og:description" content="Die Pflege von heute, ein Protokoll von Fütterungen und Häutungen, eine Diagnose und ein fundierter Ratgeber für Phidippus regius und andere Springspinnen. Kostenlos auf iPhone, iPad und Mac.">
-<meta property="og:url" content="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
-<meta property="og:locale" content="de_DE">
-<meta property="og:image" content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nahaufnahme einer Königsspringspinne, Phidippus regius">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app",
-   "name": "Jumping Spider Care",
-   "description": "Haltungs-App für Phidippus regius und andere Springspinnen: die Pflege von heute, ein Protokoll von Fütterungen, Häutungen und Kokons, eine nach Dringlichkeit sortierte Diagnose und ein Ratgeber mit Quellenangaben.",
-   "applicationCategory": "EducationalApplication",
-   "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
-   "url": "https://goldmacaw.github.io/PhidippusRegiusApp/de/",
-   "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621",
-   "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png",
-   "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/de/elevage-light-880.webp",
-   "inLanguage": [
-    "en",
-    "fr",
-    "de",
-    "it",
-    "es"
-   ],
-   "isAccessibleForFree": true,
-   "author": {
-    "@type": "Person",
-    "name": "Yannick Berthoud"
-   },
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Kostenlose Version",
-     "price": "0",
-     "priceCurrency": "EUR"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium jährlich",
-     "price": "14.99",
-     "priceCurrency": "EUR"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium monatlich",
-     "price": "2.49",
-     "priceCurrency": "EUR"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium lebenslang",
-     "price": "69.99",
-     "priceCurrency": "EUR"
-    }
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Was ist Jumping Spider Care?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Eine App für iPhone, iPad und Mac für alle, die Springspinnen halten, besonders Phidippus regius. Sie vereint Haltungsprotokoll, Pflegeerinnerungen, eine Diagnose häufiger Probleme und einen Ratgeber mit Quellenangaben."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Ist die App kostenlos?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Ja. Ratgeber, Diagnose, Erinnerungen und iCloud-Synchronisierung sind kostenlos, mit 10 Steckbriefen von 3 Arten. Das optionale Premium hebt diese Grenzen auf."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Welche Arten werden unterstützt?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi und Hyllus walckenaeri, dazu sechs Vogelspinnen der Gattung Typhochlaena. Weitere Gattungen und Arten kannst du selbst hinzufügen."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Warum frisst meine Springspinne nicht mehr?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Meist ist das normal: Eine Häutung steht bevor (Prä-Häutung) oder die Spinne hat einfach keinen Hunger. Ein eingefallener oder sehr kleiner Hinterleib ist dagegen ernst zu nehmen; der Tab Diagnose der App behandelt jeden Fall."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Brauche ich ein Konto?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Nein. Kein Konto, keine Werbung, kein Tracking. Deine Steckbriefe bleiben auf deinem Gerät und, wenn du die Synchronisierung aktivierst, in deiner privaten iCloud."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Kann ich die App auf iPhone, iPad und Mac nutzen?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Ja. Aktiviere die iCloud-Synchronisierung unter Einstellungen › Speicherort auf jedem Gerät, das mit demselben Apple Account angemeldet ist. Das ist kostenlos."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Können mehrere Personen einen Bestand betreuen?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Ja, mit dem Familienbestand von Premium. Du lädst jemanden ein, der die Steckbriefe ansehen oder auch verwalten kann und Premium erhält, solange er dazugehört."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Wie gebe ich eine Spinne mit ihrer Geschichte weiter?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tippe im Steckbrief auf „Steckbrief übergeben …“ und sende die Datei per AirDrop, Nachrichten oder E-Mail. Die neue Halterin oder der neue Halter öffnet sie in der App und erhält Foto und vollständige Geschichte. Das ist kostenlos."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Was passiert, wenn ich Premium beende?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Alle deine Steckbriefe bleiben sichtbar und bearbeitbar. Du kannst nur keine weiteren über die kostenlose Grenze hinaus hinzufügen."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Ersetzt die App den Tierarzt?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Nein. Die Inhalte dienen nur der Information. Wende dich bei Gesundheitsfragen an eine Tierärztin, einen Tierarzt oder eine Fachperson."
-     }
-    }
-   ]
-  }
- ]
-}
-</script>
+<meta content="App für iPhone, iPad und Mac zur Haltung von Phidippus regius und anderen Springspinnen: die Pflege von heute, ein Protokoll von Fütterungen und Häutungen, eine Diagnose nach Dringlichkeit und ein fundierter Ratgeber. Kostenlos, ohne Konto." name="description"/>
+<meta content="app-id=6845608621" name="apple-itunes-app"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/de/" rel="canonical"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/" hreflang="fr" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/en/" hreflang="en" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/de/" hreflang="de" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/it/" hreflang="it" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/es/" hreflang="es" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/en/" hreflang="x-default" rel="alternate"/>
+<link href="/PhidippusRegiusApp/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/PhidippusRegiusApp/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Jumping Spider Care" property="og:site_name"/>
+<meta content="Jumping Spider Care: die Haltungs-App für Springspinnen" property="og:title"/>
+<meta content="Die Pflege von heute, ein Protokoll von Fütterungen und Häutungen, eine Diagnose und ein fundierter Ratgeber für Phidippus regius und andere Springspinnen. Kostenlos auf iPhone, iPad und Mac." property="og:description"/>
+<meta content="https://goldmacaw.github.io/PhidippusRegiusApp/de/" property="og:url"/>
+<meta content="de_DE" property="og:locale"/>
+<meta content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Nahaufnahme einer Königsspringspinne, Phidippus regius" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/commun/site.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app", "name": "Jumping Spider Care", "description": "Haltungs-App für Phidippus regius und andere Springspinnen: die Pflege von heute, ein Protokoll von Fütterungen, Häutungen und Kokons, eine nach Dringlichkeit sortierte Diagnose und ein Ratgeber mit Quellenangaben.", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS 18, iPadOS 18, macOS 15", "url": "https://goldmacaw.github.io/PhidippusRegiusApp/de/", "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621", "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png", "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/de/elevage-light-880.webp", "inLanguage": ["en", "fr", "de", "it", "es"], "isAccessibleForFree": true, "author": {"@id": "https://goldmacaw.github.io/#org"}, "offers": [{"@type": "Offer", "name": "Kostenlose Version", "price": "0", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Premium jährlich", "price": "14.99", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Premium monatlich", "price": "2.49", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Premium lebenslang", "price": "69.99", "priceCurrency": "EUR"}]}, {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Was ist Jumping Spider Care?", "acceptedAnswer": {"@type": "Answer", "text": "Eine App für iPhone, iPad und Mac für alle, die Springspinnen halten, besonders Phidippus regius. Sie vereint Haltungsprotokoll, Pflegeerinnerungen, eine Diagnose häufiger Probleme und einen Ratgeber mit Quellenangaben."}}, {"@type": "Question", "name": "Ist die App kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ratgeber, Diagnose, Erinnerungen und iCloud-Synchronisierung sind kostenlos, mit 10 Steckbriefen von 3 Arten. Das optionale Premium hebt diese Grenzen auf."}}, {"@type": "Question", "name": "Welche Arten werden unterstützt?", "acceptedAnswer": {"@type": "Answer", "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi und Hyllus walckenaeri, dazu sechs Vogelspinnen der Gattung Typhochlaena. Weitere Gattungen und Arten kannst du selbst hinzufügen."}}, {"@type": "Question", "name": "Warum frisst meine Springspinne nicht mehr?", "acceptedAnswer": {"@type": "Answer", "text": "Meist ist das normal: Eine Häutung steht bevor (Prä-Häutung) oder die Spinne hat einfach keinen Hunger. Ein eingefallener oder sehr kleiner Hinterleib ist dagegen ernst zu nehmen; der Tab Diagnose der App behandelt jeden Fall."}}, {"@type": "Question", "name": "Brauche ich ein Konto?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kein Konto, keine Werbung. Deine Steckbriefe bleiben auf deinem Gerät und, wenn du die Synchronisierung aktivierst, in deiner privaten iCloud."}}, {"@type": "Question", "name": "Kann ich die App auf iPhone, iPad und Mac nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Aktiviere die iCloud-Synchronisierung unter Einstellungen › Speicherort auf jedem Gerät, das mit demselben Apple Account angemeldet ist. Das ist kostenlos."}}, {"@type": "Question", "name": "Können mehrere Personen einen Bestand betreuen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, mit dem Familienbestand von Premium. Du lädst jemanden ein, der die Steckbriefe ansehen oder auch verwalten kann und Premium erhält, solange er dazugehört."}}, {"@type": "Question", "name": "Wie gebe ich eine Spinne mit ihrer Geschichte weiter?", "acceptedAnswer": {"@type": "Answer", "text": "Tippe im Steckbrief auf „Steckbrief übergeben …“ und sende die Datei per AirDrop, Nachrichten oder E-Mail. Die neue Halterin oder der neue Halter öffnet sie in der App und erhält Foto und vollständige Geschichte. Das ist kostenlos."}}, {"@type": "Question", "name": "Was passiert, wenn ich Premium beende?", "acceptedAnswer": {"@type": "Answer", "text": "Alle deine Steckbriefe bleiben sichtbar und bearbeitbar. Du kannst nur keine weiteren über die kostenlose Grenze hinaus hinzufügen."}}, {"@type": "Question", "name": "Ersetzt die App den Tierarzt?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Inhalte dienen nur der Information. Wende dich bei Gesundheitsfragen an eine Tierärztin, einen Tierarzt oder eine Fachperson."}}]}, {"@type": "Organization", "@id": "https://goldmacaw.github.io/#org", "name": "GoldMacaw", "url": "https://goldmacaw.github.io/", "logo": "https://goldmacaw.github.io/commun/icone-512.png"}]}</script>
 </head>
-<body>
-<a class="skip" href="#content">Zum Inhalt springen</a>
-
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><img src="../img/icon-256.png" width="34" height="34" alt="">Jumping Spider Care</a>
-    <nav aria-label="Bereiche"><a href="#features">Funktionen</a><a href="#pricing">Preise</a><a href="#questions">Fragen</a></nav>
-    <a class="btn s" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Laden</a>
-  </div>
-</header>
-
-<main id="content">
-
-<section class="hero" id="top">
-  <p class="kicker">Für iPhone, iPad und Mac</p>
-  <h1>Die richtige Pflege.<br>Zur richtigen Zeit.</h1>
-  <p class="lead">Die Haltungs-App für Springspinnen.</p>
-  <div class="row">
-    <a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Laden im App Store</a>
-  </div>
-  <small>Kostenlos · Ohne Konto · Ohne Werbung</small>
-  <div class="stage">
-    <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
-    <div class="ph l"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/guide-dark-440.webp 440w, ../img/de/guide-dark-880.webp 880w" sizes="260px"><img src="../img/de/guide-light-880.webp" srcset="../img/de/guide-light-440.webp 440w, ../img/de/guide-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="Der Ratgeber der App mit dem hervorgehobenen Kapitel über das Sehen"></picture></div>
-    <div class="ph"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/elevage-dark-440.webp 440w, ../img/de/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/de/elevage-light-880.webp" srcset="../img/de/elevage-light-440.webp 440w, ../img/de/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" alt="Bestand: eine heute fällige Fütterung für Bahia mit der Taste Erledigt, darunter die sechs Spinnen im Bestand" fetchpriority="high"></picture></div>
-    <div class="ph r"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/fiche-dark-440.webp 440w, ../img/de/fiche-dark-880.webp 880w" sizes="260px"><img src="../img/de/fiche-light-880.webp" srcset="../img/de/fiche-light-440.webp 440w, ../img/de/fiche-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="Steckbrief von Bahia, adultes Weibchen, mit Tasten für Fütterung, Häutung, Wasser und Mehr"></picture></div>
-  </div>
-</section>
-
-<section class="band intro">
-  <div class="wrap mid">
-    <h2 class="rv">Eine Springspinne sagt nicht, was ihr fehlt.</h2>
-    <p class="lead rv">Das beunruhigt Halter am meisten, und das ändert die App.</p>
-  </div>
-</section>
-
-<div id="features">
-
-<section class="feat t-moss">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„Ich habe schon wieder vergessen, sie zu füttern.“</p>
-      <h2>Die App sagt dir, wen du heute fütterst.</h2>
-      <p>Eine Erinnerung zur richtigen Zeit. Ein Tippen: „Erledigt“.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/elevage-dark-440.webp 440w, ../img/de/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/de/elevage-light-880.webp" srcset="../img/de/elevage-light-440.webp 440w, ../img/de/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Bereich Heute im Bestand: eine fällige Fütterung für Bahia mit der Taste Erledigt"></picture></div>
-  </div>
-</section>
-<section class="feat t-apricot">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„Wann war noch mal ihre letzte Häutung?“</p>
-      <h2>Ihre ganze Geschichte, auf einen Blick.</h2>
-      <p>Fütterungen, Häutungen, Verweigerungen und Kokons, jeweils mit Datum.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/fiche-dark-440.webp 440w, ../img/de/fiche-dark-880.webp 880w" sizes="320px"><img src="../img/de/fiche-light-880.webp" srcset="../img/de/fiche-light-440.webp 440w, ../img/de/fiche-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Steckbrief von Bahia: Foto, Tasten für Fütterung, Häutung, Wasser und Mehr sowie ein Fütterungsvorschlag"></picture></div>
-  </div>
-</section>
-<section class="feat t-iris">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„Sie verweigert ihre Fliege seit 5 Tagen.“</p>
-      <h2>Prä-Häutung oder Problem? Jetzt hast du Anhaltspunkte.</h2>
-      <p>Keine Fütterungserinnerungen in der Prä-Häutung. Die App meldet anhaltende Verweigerungen.</p>
-    </div>
-    <div class="ph peek low rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/diagnostic-dark-440.webp 440w, ../img/de/diagnostic-dark-880.webp 880w" sizes="320px"><img src="../img/de/diagnostic-light-880.webp" srcset="../img/de/diagnostic-light-440.webp 440w, ../img/de/diagnostic-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Tab Diagnose: Futterverweigerung, meist steht eine Häutung bevor oder die Spinne hat keinen Hunger"></picture></div>
-  </div>
-</section>
-<section class="feat t-alert">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„Sie steckt in der Häutung fest. Was tun?“</p>
-      <h2>Die richtigen Handgriffe, sofort.</h2>
-      <p>Anzeichen, Ursachen und was zu tun ist, nach Dringlichkeit sortiert.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/probleme-dark-440.webp 440w, ../img/de/probleme-dark-880.webp 880w" sizes="320px"><img src="../img/de/probleme-light-880.webp" srcset="../img/de/probleme-light-440.webp 440w, ../img/de/probleme-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Problemseite zu einer schwierigen Häutung, als dringend markiert, mit Anzeichen und möglichen Ursachen"></picture></div>
-  </div>
-</section>
-<section class="feat t-water">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„In den Foren sagt jeder etwas anderes.“</p>
-      <h2>Ein Ratgeber mit Quellenangaben.</h2>
-      <p>36 Kapitel, mit ihren Quellen.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/guide-dark-440.webp 440w, ../img/de/guide-dark-880.webp 880w" sizes="320px"><img src="../img/de/guide-light-880.webp" srcset="../img/de/guide-light-440.webp 440w, ../img/de/guide-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Ratgeber: Anleitungen zur App und das hervorgehobene Kapitel über das Sehen"></picture></div>
-  </div>
-</section>
-<section class="feat t-stone wide">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">„Ein Heft, eine Tabelle und der Rest im Kopf.“</p>
-      <h2>Alles an einem Ort. Auf all deinen Geräten.</h2>
-      <p>iPhone, iPad und Mac, über iCloud synchronisiert, kostenlos.</p>
-    </div>
-    <div class="pad rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/de/ipad-dark-720.webp 720w, ../img/de/ipad-dark-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px"><img src="../img/de/ipad-light-1440.webp" srcset="../img/de/ipad-light-720.webp 720w, ../img/de/ipad-light-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px" width="1440" height="1920" loading="lazy" alt="Die App auf dem iPad: links der Bestand, rechts der geöffnete Steckbrief von Bahia"></picture></div>
-  </div>
-</section>
-
-</div>
-
-<section class="band">
-  <div class="wrap mid">
-    <p class="tag t-plain rv">„Klingt kompliziert.“</p>
-    <h2 class="rv">Startklar in 3 Schritten.</h2>
-    <ol class="steps">
-      <li class="rv"><h3>Spinne hinzufügen</h3></li>
-      <li class="rv"><h3>Auf „Erledigt“ tippen</h3></li>
-      <li class="rv"><h3>Den Erinnerungen folgen</h3></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band velvet">
-  <div class="wrap mid">
-    <p class="tag t-plain rv">„Noch ein Konto anlegen?“</p>
-    <h2 class="rv">Nein. Deine Daten bleiben bei dir.</h2>
-    <p class="lead rv">Der Entwickler sieht nichts von dem, was du eingibst.</p>
-    <div class="facts">
-      <div class="rv"><h3>Kein Konto</h3></div>
-      <div class="rv"><h3>Keine Werbung, kein Tracking</h3></div>
-      <div class="rv"><h3>Auf deinem Gerät und in deiner iCloud</h3></div>
-      <div class="rv"><h3>„Keine Daten erfasst“</h3></div>
-    </div>
-    <p class="more"><a href="privacy.html">Datenschutzerklärung lesen</a></p>
-  </div>
-</section>
-
-<section class="band" id="pricing">
-  <div class="wrap">
-    <div class="mid">
-      <p class="tag t-plain rv">„Noch ein Abo?“</p>
-      <h2 class="rv">Das Wesentliche ist kostenlos. Für immer.</h2>
-      <p class="lead rv">Premium, für große Bestände. Auch als einmaliger Kauf auf Lebenszeit.</p>
-    </div>
-    <div class="price">
-      <div class="box rv">
-        <h3>Kostenlos</h3>
-        <ul>
-          <li>Der ganze Ratgeber und die Diagnose</li>
-          <li>Die Pflege von heute und Erinnerungen</li>
-          <li>iCloud-Synchronisierung</li>
-          <li>Steckbriefe an andere Halter übergeben</li>
-          <li>10 Steckbriefe, von 3 Arten</li>
-        </ul>
-        <div class="amt"><div class="big">0 €</div><p>Ohne Zeitlimit.</p></div>
-      </div>
-      <div class="box p rv">
-        <h3>Premium</h3>
-        <ul>
-          <li>Unbegrenzt Steckbriefe und Arten</li>
-          <li>Alle Jungtiere eines Geleges auf einmal</li>
-          <li>QR-Etiketten zum Drucken für deine Dosen</li>
-          <li>Protokoll-Export (CSV)</li>
-          <li>Familienbestand, gemeinsam verwaltet</li>
-          <li>Apple Familienfreigabe, bis zu 6 Personen</li>
-        </ul>
-        <div class="plans">
-          <div class="y"><p><b>Jährlich</b>, eine Woche gratis testen</p><div class="big">14,99 € pro Jahr</div><p>Das sind 1,25 € im Monat.</p></div>
-          <div><p><b>Monatlich</b></p><div class="big">2,49 €</div><p>Pro Monat. Jederzeit kündbar.</p></div>
-        </div>
-        <p class="fine">Lieber einmal bezahlen? Premium auf Lebenszeit: 69,99 €.</p>
-      </div>
-    </div>
-    <p class="fine g">Erinnerung zwei Tage vor Ende des Tests. Jederzeit kündbar. Ohne Premium bleiben deine Steckbriefe bearbeitbar. Preise in Euro: Der App Store zeigt den Preis deines Landes.</p>
-  </div>
-</section>
-
-<section class="band soft" id="questions">
-  <div class="wrap">
-    <h2 class="mid rv">Deine Fragen</h2>
-    <div class="faq">
-      <details open><summary><h3>Was ist Jumping Spider Care?</h3></summary><p>Eine App für iPhone, iPad und Mac für alle, die Springspinnen halten, besonders <i>Phidippus regius</i>. Sie vereint Haltungsprotokoll, Pflegeerinnerungen, eine Diagnose häufiger Probleme und einen Ratgeber mit Quellenangaben.</p></details>
-      <details><summary><h3>Ist die App kostenlos?</h3></summary><p>Ja. Ratgeber, Diagnose, Erinnerungen und iCloud-Synchronisierung sind kostenlos, mit 10 Steckbriefen von 3 Arten. Das optionale Premium hebt diese Grenzen auf.</p></details>
-      <details><summary><h3>Welche Arten werden unterstützt?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> und <i>Hyllus walckenaeri</i>, dazu sechs Vogelspinnen der Gattung <i>Typhochlaena</i>. Weitere Gattungen und Arten kannst du selbst hinzufügen.</p></details>
-      <details><summary><h3>Warum frisst meine Springspinne nicht mehr?</h3></summary><p>Meist ist das normal: Eine Häutung steht bevor (Prä-Häutung) oder die Spinne hat einfach keinen Hunger. Ein eingefallener oder sehr kleiner Hinterleib ist dagegen ernst zu nehmen; der Tab Diagnose der App behandelt jeden Fall.</p></details>
-      <details><summary><h3>Brauche ich ein Konto?</h3></summary><p>Nein. Kein Konto, keine Werbung, kein Tracking. Deine Steckbriefe bleiben auf deinem Gerät und, wenn du die Synchronisierung aktivierst, in deiner privaten iCloud.</p></details>
-      <details><summary><h3>Kann ich die App auf iPhone, iPad und Mac nutzen?</h3></summary><p>Ja. Aktiviere die iCloud-Synchronisierung unter Einstellungen › Speicherort auf jedem Gerät, das mit demselben Apple Account angemeldet ist. Das ist kostenlos.</p></details>
-      <details><summary><h3>Können mehrere Personen einen Bestand betreuen?</h3></summary><p>Ja, mit dem Familienbestand von Premium. Du lädst jemanden ein, der die Steckbriefe ansehen oder auch verwalten kann und Premium erhält, solange er dazugehört.</p></details>
-      <details><summary><h3>Wie gebe ich eine Spinne mit ihrer Geschichte weiter?</h3></summary><p>Tippe im Steckbrief auf „Steckbrief übergeben …“ und sende die Datei per AirDrop, Nachrichten oder E-Mail. Die neue Halterin oder der neue Halter öffnet sie in der App und erhält Foto und vollständige Geschichte. Das ist kostenlos.</p></details>
-      <details><summary><h3>Was passiert, wenn ich Premium beende?</h3></summary><p>Alle deine Steckbriefe bleiben sichtbar und bearbeitbar. Du kannst nur keine weiteren über die kostenlose Grenze hinaus hinzufügen.</p></details>
-      <details><summary><h3>Ersetzt die App den Tierarzt?</h3></summary><p>Nein. Die Inhalte dienen nur der Information. Wende dich bei Gesundheitsfragen an eine Tierärztin, einen Tierarzt oder eine Fachperson.</p></details>
-    </div>
-    <p class="fine g">Weitere Fragen? Siehe die Seite <a href="support.html">Support</a>.</p>
-  </div>
-</section>
-
-<section class="hero end">
-  <h2>Eine gut betreute Spinne.</h2>
-  <p class="lead">Kostenlos auf iPhone, iPad und Mac.</p>
-  <div class="row"><a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Laden im App Store</a></div>
-  <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav aria-label="Informationen"><a href="support.html">Support</a><a href="privacy.html">Datenschutz</a><a href="terms.html">Nutzungsbedingungen</a><a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></nav>
-    <p>Jumping Spider Care wird in der Schweiz von Yannick Berthoud entwickelt, Rue du Clédard 1, 1740 Neyruz. Die Inhalte dienen nur der Information und ersetzen nicht den Rat einer Fachperson.</p>
-    <p>Apple, iPhone, iPad, Mac, iCloud und App Store sind Marken von Apple Inc.</p>
-    <nav class="langs" aria-label="Sprache"><a href="../" lang="fr" hreflang="fr">Français</a><a href="../en/" lang="en" hreflang="en">English</a><a href="./" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a></nav>
-    <p>© 2026 Yannick Berthoud</p>
-  </div>
-</footer>
-
-<script>
-(function () {
-  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  document.documentElement.classList.add('anim');
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
-  document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
-})();
-</script>
+<body class="jsc">
+<header class="nb"><div class="w"><a class="me" href="/de/">GoldMacaw</a><nav aria-label="Apps" class="ap"><a href="/kidtandem/de/"><img alt="" height="42" src="/kidtandem/assets/icon.svg" width="42"/>KidTandem</a><a href="/gifts/de/"><img alt="" height="42" src="/gifts/img/icone-180.png" width="42"/>Gifts</a><a href="/immersive-language/de/"><img alt="" class="cfi" height="35" src="/commun/cafe.webp" width="42"/>Immersive Language</a><a aria-current="page" href="/PhidippusRegiusApp/de/"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</a></nav><details class="mn mob" name="m"><summary>Apps</summary><div><a href="/kidtandem/de/"><img alt="" height="42" src="/kidtandem/assets/icon.svg" width="42"/>KidTandem</a><a href="/gifts/de/"><img alt="" height="42" src="/gifts/img/icone-180.png" width="42"/>Gifts</a><a href="/immersive-language/de/"><img alt="" class="cfi" height="35" src="/commun/cafe.webp" width="42"/>Immersive Language</a><a aria-current="page" href="/PhidippusRegiusApp/de/"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</a></div></details><details class="mn" name="m"><summary><img alt="" class="fl" height="16" src="/commun/drapeaux/de.svg" width="22"/><span class="ln">Deutsch</span></summary><div class="lgs"><a href="/PhidippusRegiusApp/" hreflang="fr" lang="fr"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/fr.svg" width="22"/>Français</a><a href="/PhidippusRegiusApp/en/" hreflang="en" lang="en"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/gb.svg" width="22"/>English</a><a aria-current="true" href="/PhidippusRegiusApp/de/" hreflang="de" lang="de"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/de.svg" width="22"/>Deutsch</a><a href="/PhidippusRegiusApp/it/" hreflang="it" lang="it"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/it.svg" width="22"/>Italiano</a><a href="/PhidippusRegiusApp/es/" hreflang="es" lang="es"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/es.svg" width="22"/>Español</a></div></details></div></header>
+<div class="top"><div class="sb w"><span class="me"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</span><nav><a href="#features">Funktionen</a><a href="#pricing">Preise</a><a href="#questions">Fragen</a></nav><details class="mn" name="m"><summary>Hilfe und Rechtliches</summary><div><a href="/PhidippusRegiusApp/de/support.html">Support</a><a href="/PhidippusRegiusApp/de/privacy.html">Datenschutz</a><a href="/PhidippusRegiusApp/de/terms.html">Nutzungsbedingungen</a><a class="ex" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA (Apple)</a></div></details></div>
+<section class="op w" id="haut"><p class="kk">Die Haltungs-App für Springspinnen.</p><h1>Die richtige Pflege.<br/>Zur richtigen Zeit.</h1><p class="lead">Du weißt, wer Futter braucht, wann du dir Sorgen machen musst und was zu tun ist. Bleibt nur noch, sie zu genießen.</p><a class="btn" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Laden im App Store</a><span class="pf"><svg aria-label="iPhone" role="img" viewbox="0 0 28 24"><title>iPhone</title><rect height="21" rx="3" width="12" x="8" y="1.5"></rect><path d="M12.5 19.5h3"></path></svg><svg aria-label="iPad" role="img" viewbox="0 0 28 24"><title>iPad</title><rect height="21" rx="2.6" width="19" x="4.5" y="1.5"></rect><path d="M12 19.5h4"></path></svg><svg aria-label="Mac" role="img" viewbox="0 0 28 24"><title>Mac</title><rect height="12.5" rx="1.8" width="18" x="5" y="4"></rect><path d="M1.5 20.2h25"></path></svg></span><small>Kostenlos · Ohne Konto · Ohne Werbung</small></section>
+<div class="st3"><div class="ph"><img alt="Der Ratgeber der App mit dem hervorgehobenen Kapitel über das Sehen" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/de/guide-dark-880.webp" width="880"/></div><div class="ph"><img alt="Bestand: eine heute fällige Fütterung für Bahia mit der Taste Erledigt, darunter die sechs Spinnen im Bestand" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/de/elevage-dark-880.webp" width="880"/></div><div class="ph"><img alt="Steckbrief von Bahia, adultes Weibchen, mit Tasten für Fütterung, Häutung, Wasser und Mehr" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/de/fiche-dark-880.webp" width="880"/></div></div></div>
+<main><section class="sec w" id="features"><div class="hd c"><h2>Eine Springspinne sagt nicht, was ihr fehlt.</h2><p class="lead">Das beunruhigt Halter am meisten, und das ändert die App.</p></div>
+<div class="bn"><article class="gl o t4"><div class="tx"><p class="sq">„Ich habe schon wieder vergessen, sie zu füttern.“</p><h3>Die App sagt dir, wen du heute fütterst.</h3><p>Eine Erinnerung zur richtigen Zeit. Ein Tippen: „Erledigt“.</p></div><div class="ph"><img alt="Bereich Heute im Bestand: eine fällige Fütterung für Bahia mit der Taste Erledigt" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/de/elevage-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">„Wann war noch mal ihre letzte Häutung?“</p><h3>Ihre ganze Geschichte, auf einen Blick.</h3><p>Fütterungen, Häutungen, Verweigerungen und Kokons, jeweils mit Datum.</p></div><div class="ph"><img alt="Steckbrief von Bahia: Foto, Tasten für Fütterung, Häutung, Wasser und Mehr sowie ein Fütterungsvorschlag" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/de/fiche-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">„Sie verweigert ihre Fliege seit 5 Tagen.“</p><h3>Prä-Häutung oder Problem? Jetzt hast du Anhaltspunkte.</h3><p>Keine Fütterungserinnerungen in der Prä-Häutung. Die App meldet anhaltende Verweigerungen.</p></div><div class="ph"><img alt="Tab Diagnose: Futterverweigerung, meist steht eine Häutung bevor oder die Spinne hat keinen Hunger" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/de/diagnostic-dark-880.webp" width="880"/></div></article><article class="gl o t4"><div class="tx"><p class="sq">„Sie steckt in der Häutung fest. Was tun?“</p><h3>Die richtigen Handgriffe, sofort.</h3><p>Du siehst, was dringend ist und was zu tun ist, ohne eine Stunde zu suchen.<span class="dt">Anzeichen, Ursachen und was zu tun ist, nach Dringlichkeit sortiert.</span></p></div><div class="ph"><img alt="Problemseite zu einer schwierigen Häutung, als dringend markiert, mit Anzeichen und möglichen Ursachen" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/de/probleme-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">„In den Foren sagt jeder etwas anderes.“</p><h3>Ein Ratgeber mit Quellenangaben.</h3><p>Eine klare Antwort statt zehn widersprüchlicher Meinungen. Und du kannst nachsehen, woher sie stammt.<span class="dt">36 Kapitel, mit ihren Quellen.</span></p></div><div class="ph"><img alt="Ratgeber: Anleitungen zur App und das hervorgehobene Kapitel über das Sehen" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/de/guide-dark-880.webp" width="880"/></div></article><article class="gl o t4"><div class="tx"><p class="sq">„Ein Heft, eine Tabelle und der Rest im Kopf.“</p><h3>Alles an einem Ort. Auf all deinen Geräten.</h3><p>Dein Tagebuch ist da, wo du bist: am Terrarium, auf dem Sofa oder am Schreibtisch. Kostenlos.<span class="dt">iPhone, iPad und Mac, über iCloud synchronisiert, kostenlos.</span></p></div><div class="pad"><img alt="Die App auf dem iPad: links der Bestand, rechts der geöffnete Steckbrief von Bahia" height="1920" loading="lazy" src="/PhidippusRegiusApp/img/de/ipad-dark-1440.webp" width="1440"/></div></article></div></section>
+<section class="sec w"><div class="hd"><p class="sq">„Klingt kompliziert.“</p><h2>Startklar in 3 Schritten.</h2></div><ol class="sp"><li class="gl"><h3>Spinne hinzufügen</h3></li><li class="gl"><h3>Auf „Erledigt“ tippen</h3></li><li class="gl"><h3>Den Erinnerungen folgen</h3></li></ol></section>
+<section class="sec w"><div class="gl o pv"><p class="sq">„Noch ein Konto anlegen?“</p><h2>Nein. Deine Daten bleiben bei dir.</h2><p class="lead">Der Entwickler sieht nichts von dem, was du eingibst.</p><ul class="fx"><li>Kein Konto</li><li>Keine Werbung</li><li>Auf deinem Gerät und in deiner iCloud</li></ul><p><a href="/PhidippusRegiusApp/de/privacy.html">Datenschutzerklärung lesen</a></p></div></section>
+<section class="sec w" id="pricing"><div class="hd"><p class="sq">„Noch ein Abo?“</p><h2>Das Wesentliche ist kostenlos. Für immer.</h2><p class="lead">Premium, für große Bestände. Auch als einmaliger Kauf auf Lebenszeit.</p></div>
+<div class="px"><div class="gl"><h3>Kostenlos</h3><ul>
+<li>Der ganze Ratgeber und die Diagnose</li>
+<li>Die Pflege von heute und Erinnerungen</li>
+<li>iCloud-Synchronisierung</li>
+<li>Steckbriefe an andere Halter übergeben</li>
+<li>10 Steckbriefe, von 3 Arten</li>
+</ul><div class="pl"><div><p class="big">0 €</p><p>Ohne Zeitlimit.</p></div></div></div><div class="gl o p"><h3>Premium</h3><ul>
+<li>Unbegrenzt Steckbriefe und Arten</li>
+<li>Alle Jungtiere eines Geleges auf einmal</li>
+<li>QR-Etiketten zum Drucken für deine Dosen</li>
+<li>Protokoll-Export (CSV)</li>
+<li>Familienbestand, gemeinsam verwaltet</li>
+<li>Apple Familienfreigabe, bis zu 6 Personen</li>
+</ul><div class="pl"><div><p><b>Jährlich</b>, eine Woche gratis testen</p><div class="big">14,99 € pro Jahr</div><p>Das sind 1,25 € im Monat.</p></div><div><p><b>Monatlich</b></p><div class="big">2,49 €</div><p>Pro Monat. Jederzeit kündbar.</p></div></div><p>Lieber einmal bezahlen? Premium auf Lebenszeit: 69,99 €.</p></div></div><p class="fine">Erinnerung zwei Tage vor Ende des Tests. Jederzeit kündbar. Ohne Premium bleiben deine Steckbriefe bearbeitbar. Preise in Euro: Der App Store zeigt den Preis deines Landes.</p></section>
+<section class="sec w fq" id="questions"><div><h2>Deine Fragen</h2><p class="lead" style="margin-top:18px">Weitere Fragen? Siehe die Seite <a href="/PhidippusRegiusApp/de/support.html">Support</a>.</p></div><div><details open=""><summary><h3>Was ist Jumping Spider Care?</h3></summary><p>Eine App für iPhone, iPad und Mac für alle, die Springspinnen halten, besonders <i>Phidippus regius</i>. Sie vereint Haltungsprotokoll, Pflegeerinnerungen, eine Diagnose häufiger Probleme und einen Ratgeber mit Quellenangaben.</p></details><details><summary><h3>Ist die App kostenlos?</h3></summary><p>Ja. Ratgeber, Diagnose, Erinnerungen und iCloud-Synchronisierung sind kostenlos, mit 10 Steckbriefen von 3 Arten. Das optionale Premium hebt diese Grenzen auf.</p></details><details><summary><h3>Welche Arten werden unterstützt?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> und <i>Hyllus walckenaeri</i>, dazu sechs Vogelspinnen der Gattung <i>Typhochlaena</i>. Weitere Gattungen und Arten kannst du selbst hinzufügen.</p></details><details><summary><h3>Warum frisst meine Springspinne nicht mehr?</h3></summary><p>Meist ist das normal: Eine Häutung steht bevor (Prä-Häutung) oder die Spinne hat einfach keinen Hunger. Ein eingefallener oder sehr kleiner Hinterleib ist dagegen ernst zu nehmen; der Tab Diagnose der App behandelt jeden Fall.</p></details><details><summary><h3>Brauche ich ein Konto?</h3></summary><p>Nein. Kein Konto, keine Werbung. Deine Steckbriefe bleiben auf deinem Gerät und, wenn du die Synchronisierung aktivierst, in deiner privaten iCloud.</p></details><details><summary><h3>Kann ich die App auf iPhone, iPad und Mac nutzen?</h3></summary><p>Ja. Aktiviere die iCloud-Synchronisierung unter Einstellungen › Speicherort auf jedem Gerät, das mit demselben Apple Account angemeldet ist. Das ist kostenlos.</p></details><details><summary><h3>Können mehrere Personen einen Bestand betreuen?</h3></summary><p>Ja, mit dem Familienbestand von Premium. Du lädst jemanden ein, der die Steckbriefe ansehen oder auch verwalten kann und Premium erhält, solange er dazugehört.</p></details><details><summary><h3>Wie gebe ich eine Spinne mit ihrer Geschichte weiter?</h3></summary><p>Tippe im Steckbrief auf „Steckbrief übergeben …“ und sende die Datei per AirDrop, Nachrichten oder E-Mail. Die neue Halterin oder der neue Halter öffnet sie in der App und erhält Foto und vollständige Geschichte. Das ist kostenlos.</p></details><details><summary><h3>Was passiert, wenn ich Premium beende?</h3></summary><p>Alle deine Steckbriefe bleiben sichtbar und bearbeitbar. Du kannst nur keine weiteren über die kostenlose Grenze hinaus hinzufügen.</p></details><details><summary><h3>Ersetzt die App den Tierarzt?</h3></summary><p>Nein. Die Inhalte dienen nur der Information. Wende dich bei Gesundheitsfragen an eine Tierärztin, einen Tierarzt oder eine Fachperson.</p></details></div></section><section class="sec w" id="aide-app"><div class="hd"><h2>Support</h2></div><ul class="hp"><li><a href="/PhidippusRegiusApp/de/support.html#araignee-sur-le-dos-t">Spinne auf dem Rücken: nicht umsetzen</a></li><li><a href="/PhidippusRegiusApp/de/support.html#retirer-acces-t">Einer eingeladenen Person den Zugriff entziehen</a></li><li><a href="/PhidippusRegiusApp/de/support.html#kontakt">Kontakt</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q4">Werden meine Daten gesichert?</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q5">Wie übergebe ich einen Steckbrief an einen anderen Halter?</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q6">Kann ich meine Steckbriefe zwischen iPhone und iPad synchronisieren?</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q7">Wie funktioniert der Familienbestand?</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q8">Ich erhalte keine Pflege-Erinnerungen.</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q9">Wie stelle ich meine Premium-Käufe wieder her?</a></li><li><a href="/PhidippusRegiusApp/de/support.html#q10">Wie ändere ich die Sprache der App?</a></li></ul></section>
+<section class="sec w"><div class="gl o fi"><h2>Eine gut betreute Spinne.</h2><p class="lead">Kostenlos starten.</p><a class="btn" href="https://apps.apple.com/app/id6845608621">Laden im App Store</a><span class="pf"><svg aria-label="iPhone" role="img" viewbox="0 0 28 24"><title>iPhone</title><rect height="21" rx="3" width="12" x="8" y="1.5"></rect><path d="M12.5 19.5h3"></path></svg><svg aria-label="iPad" role="img" viewbox="0 0 28 24"><title>iPad</title><rect height="21" rx="2.6" width="19" x="4.5" y="1.5"></rect><path d="M12 19.5h4"></path></svg><svg aria-label="Mac" role="img" viewbox="0 0 28 24"><title>Mac</title><rect height="12.5" rx="1.8" width="18" x="5" y="4"></rect><path d="M1.5 20.2h25"></path></svg></span></div></section></main>
+<footer class="pi"><div class="w"><nav><a href="/de/">GoldMacaw</a><a href="/PhidippusRegiusApp/de/support.html">Support</a><a href="/PhidippusRegiusApp/de/privacy.html">Datenschutz</a><a href="/PhidippusRegiusApp/de/terms.html">Nutzungsbedingungen</a><a class="ex" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA (Apple)</a><a href="/credits/de/">Bildnachweise und Transparenz</a></nav><p>Die Inhalte dienen nur der Information und ersetzen nicht den Rat einer Fachperson.</p><p>Apple, iPhone, iPad, Mac, iCloud und App Store sind Marken von Apple Inc.</p><p>© 2026 GoldMacaw</p><p>Fotos: spidereyes2020 und Kaldari (CC0), Amandine Aué (mit Genehmigung), <a href="https://www.inaturalist.org/observations/316971911">Rainer Breitling</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, zugeschnitten).</p><nav aria-label="Language" class="lg"><a href="/PhidippusRegiusApp/" hreflang="fr" lang="fr">Français</a><a href="/PhidippusRegiusApp/en/" hreflang="en" lang="en">English</a><a aria-current="page" href="/PhidippusRegiusApp/de/" hreflang="de" lang="de">Deutsch</a><a href="/PhidippusRegiusApp/it/" hreflang="it" lang="it">Italiano</a><a href="/PhidippusRegiusApp/es/" hreflang="es" lang="es">Español</a></nav></div></footer>
+<script>addEventListener('click',e=>document.querySelectorAll('.mn[open]').forEach(d=>d.contains(e.target)||(d.open=false)));(f=()=>{const h=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=h&&h.closest('details');if(d&&!d.open){d.open=true;h.scrollIntoView()}})();addEventListener('hashchange',f);addEventListener('keydown',e=>e.key=='Escape'&&document.querySelectorAll('.mn[open]').forEach(d=>d.open=false))</script>
 </body>
 </html>

@@ -1,392 +1,65 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#F4F1EC" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#141110" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <title>Jumping Spider Care: the husbandry app for jumping spiders</title>
-<meta name="description" content="iPhone, iPad and Mac app to keep Phidippus regius and other jumping spiders: today’s care, a log of feedings and molts, a diagnostic sorted by urgency and a guide that cites its sources. Free, no account.">
-<meta name="apple-itunes-app" content="app-id=6845608621">
-<link rel="canonical" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<link rel="alternate" hreflang="fr" href="https://goldmacaw.github.io/PhidippusRegiusApp/">
-<link rel="alternate" hreflang="en" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<link rel="alternate" hreflang="de" href="https://goldmacaw.github.io/PhidippusRegiusApp/de/">
-<link rel="alternate" hreflang="it" href="https://goldmacaw.github.io/PhidippusRegiusApp/it/">
-<link rel="alternate" hreflang="es" href="https://goldmacaw.github.io/PhidippusRegiusApp/es/">
-<link rel="alternate" hreflang="x-default" href="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="stylesheet" href="../home.css">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Jumping Spider Care">
-<meta property="og:title" content="Jumping Spider Care: the husbandry app for jumping spiders">
-<meta property="og:description" content="Today’s care, a log of feedings and molts, a diagnostic and a guide that cites its sources for Phidippus regius and other jumping spiders. Free on iPhone, iPad and Mac.">
-<meta property="og:url" content="https://goldmacaw.github.io/PhidippusRegiusApp/en/">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Close-up of a regal jumping spider, Phidippus regius">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app",
-   "name": "Jumping Spider Care",
-   "description": "Husbandry app for Phidippus regius and other jumping spiders: today’s care, a log of feedings, molts and egg sacs, a diagnostic sorted by urgency and a guide that cites its sources.",
-   "applicationCategory": "EducationalApplication",
-   "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
-   "url": "https://goldmacaw.github.io/PhidippusRegiusApp/en/",
-   "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621",
-   "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png",
-   "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/en/elevage-light-880.webp",
-   "inLanguage": [
-    "en",
-    "fr",
-    "de",
-    "it",
-    "es"
-   ],
-   "isAccessibleForFree": true,
-   "author": {
-    "@type": "Person",
-    "name": "Yannick Berthoud"
-   },
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Free version",
-     "price": "0",
-     "priceCurrency": "USD"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium yearly",
-     "price": "14.99",
-     "priceCurrency": "USD"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium monthly",
-     "price": "2.49",
-     "priceCurrency": "USD"
-    },
-    {
-     "@type": "Offer",
-     "name": "Premium lifetime",
-     "price": "69.99",
-     "priceCurrency": "USD"
-    }
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is Jumping Spider Care?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "An iPhone, iPad and Mac app for people who keep jumping spiders, especially Phidippus regius. It brings together a husbandry log, care reminders, a diagnostic of common problems and a guide that cites its sources."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is the app free?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. The guide, the diagnostic, reminders and iCloud sync are free, with 10 spider records of 3 species. Optional Premium removes these limits."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which species are supported?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi and Hyllus walckenaeri, plus six tarantulas of the genus Typhochlaena. You can also add other genera and species yourself."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Why has my jumping spider stopped eating?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Most of the time, this is normal: a molt is coming (premolt) or the spider simply isn’t hungry. A shriveled or very small abdomen, however, is a sign to take seriously; the app’s Diagnostic tab covers each case."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do I need an account?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. There is no account, no ads and no tracking. Your records stay on your device, and in your private iCloud if you turn on sync."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I use the app on iPhone, iPad and Mac?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Turn on iCloud sync in Settings › Storage on each device signed in to the same Apple Account. It’s free."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can several people look after one collection?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, with the Premium family collection. You invite someone, who can view the records or also manage them, and they get Premium for as long as they are part of the collection."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do I give a spider away with its history?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "On the record, tap “Transfer Record…” and send the file by AirDrop, Messages or email. The new owner opens it in the app and gets the photo and the full history. It’s free."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What happens if I stop Premium?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "All your records stay viewable and editable. You just can’t add more beyond the free limit."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does the app replace a vet?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. The content is for information only. For an animal’s health, see a vet or a specialist."
-     }
-    }
-   ]
-  }
- ]
-}
-</script>
+<meta content="iPhone, iPad and Mac app to keep Phidippus regius and other jumping spiders: today’s care, a log of feedings and molts, a diagnostic sorted by urgency and a guide that cites its sources. Free, no account." name="description"/>
+<meta content="app-id=6845608621" name="apple-itunes-app"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/en/" rel="canonical"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/" hreflang="fr" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/en/" hreflang="en" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/de/" hreflang="de" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/it/" hreflang="it" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/es/" hreflang="es" rel="alternate"/>
+<link href="https://goldmacaw.github.io/PhidippusRegiusApp/en/" hreflang="x-default" rel="alternate"/>
+<link href="/PhidippusRegiusApp/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/PhidippusRegiusApp/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Jumping Spider Care" property="og:site_name"/>
+<meta content="Jumping Spider Care: the husbandry app for jumping spiders" property="og:title"/>
+<meta content="Today’s care, a log of feedings and molts, a diagnostic and a guide that cites its sources for Phidippus regius and other jumping spiders. Free on iPhone, iPad and Mac." property="og:description"/>
+<meta content="https://goldmacaw.github.io/PhidippusRegiusApp/en/" property="og:url"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="https://goldmacaw.github.io/PhidippusRegiusApp/img/social.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Close-up of a regal jumping spider, Phidippus regius" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+
+<link href="/commun/site.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://goldmacaw.github.io/PhidippusRegiusApp/#app", "name": "Jumping Spider Care", "description": "Husbandry app for Phidippus regius and other jumping spiders: today’s care, a log of feedings, molts and egg sacs, a diagnostic sorted by urgency and a guide that cites its sources.", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS 18, iPadOS 18, macOS 15", "url": "https://goldmacaw.github.io/PhidippusRegiusApp/en/", "installUrl": "https://apps.apple.com/app/jumping-spider-care/id6845608621", "image": "https://goldmacaw.github.io/PhidippusRegiusApp/img/icon-256.png", "screenshot": "https://goldmacaw.github.io/PhidippusRegiusApp/img/en/elevage-light-880.webp", "inLanguage": ["en", "fr", "de", "it", "es"], "isAccessibleForFree": true, "author": {"@id": "https://goldmacaw.github.io/#org"}, "offers": [{"@type": "Offer", "name": "Free version", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Premium yearly", "price": "14.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Premium monthly", "price": "2.49", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Premium lifetime", "price": "69.99", "priceCurrency": "USD"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is Jumping Spider Care?", "acceptedAnswer": {"@type": "Answer", "text": "An iPhone, iPad and Mac app for people who keep jumping spiders, especially Phidippus regius. It brings together a husbandry log, care reminders, a diagnostic of common problems and a guide that cites its sources."}}, {"@type": "Question", "name": "Is the app free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The guide, the diagnostic, reminders and iCloud sync are free, with 10 spider records of 3 species. Optional Premium removes these limits."}}, {"@type": "Question", "name": "Which species are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Phidippus regius, Phidippus audax, Phidippus otiosus, Hyllus diardi and Hyllus walckenaeri, plus six tarantulas of the genus Typhochlaena. You can also add other genera and species yourself."}}, {"@type": "Question", "name": "Why has my jumping spider stopped eating?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the time, this is normal: a molt is coming (premolt) or the spider simply isn’t hungry. A shriveled or very small abdomen, however, is a sign to take seriously; the app’s Diagnostic tab covers each case."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account and no ads. Your records stay on your device, and in your private iCloud if you turn on sync."}}, {"@type": "Question", "name": "Can I use the app on iPhone, iPad and Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turn on iCloud sync in Settings › Storage on each device signed in to the same Apple Account. It’s free."}}, {"@type": "Question", "name": "Can several people look after one collection?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with the Premium family collection. You invite someone, who can view the records or also manage them, and they get Premium for as long as they are part of the collection."}}, {"@type": "Question", "name": "How do I give a spider away with its history?", "acceptedAnswer": {"@type": "Answer", "text": "On the record, tap “Transfer Record…” and send the file by AirDrop, Messages or email. The new owner opens it in the app and gets the photo and the full history. It’s free."}}, {"@type": "Question", "name": "What happens if I stop Premium?", "acceptedAnswer": {"@type": "Answer", "text": "All your records stay viewable and editable. You just can’t add more beyond the free limit."}}, {"@type": "Question", "name": "Does the app replace a vet?", "acceptedAnswer": {"@type": "Answer", "text": "No. The content is for information only. For an animal’s health, see a vet or a specialist."}}]}, {"@type": "Organization", "@id": "https://goldmacaw.github.io/#org", "name": "GoldMacaw", "url": "https://goldmacaw.github.io/", "logo": "https://goldmacaw.github.io/commun/icone-512.png"}]}</script>
 </head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
-
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><img src="../img/icon-256.png" width="34" height="34" alt="">Jumping Spider Care</a>
-    <nav aria-label="Sections"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#questions">Questions</a></nav>
-    <a class="btn s" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Download</a>
-  </div>
-</header>
-
-<main id="content">
-
-<section class="hero" id="top">
-  <p class="kicker">For iPhone, iPad and Mac</p>
-  <h1>The right care.<br>At the right time.</h1>
-  <p class="lead">The husbandry app for jumping spiders.</p>
-  <div class="row">
-    <a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Download on the App Store</a>
-  </div>
-  <small>Free · No account · No ads</small>
-  <div class="stage">
-    <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
-    <div class="ph l"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/guide-dark-440.webp 440w, ../img/en/guide-dark-880.webp 880w" sizes="260px"><img src="../img/en/guide-light-880.webp" srcset="../img/en/guide-light-440.webp 440w, ../img/en/guide-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="The app’s Guide screen, with the featured chapter on vision"></picture></div>
-    <div class="ph"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/elevage-dark-440.webp 440w, ../img/en/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/en/elevage-light-880.webp" srcset="../img/en/elevage-light-440.webp 440w, ../img/en/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" alt="Collection screen: a feeding due today for Bahia, with a Done button, then the six spiders in the collection" fetchpriority="high"></picture></div>
-    <div class="ph r"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/fiche-dark-440.webp 440w, ../img/en/fiche-dark-880.webp 880w" sizes="260px"><img src="../img/en/fiche-light-880.webp" srcset="../img/en/fiche-light-440.webp 440w, ../img/en/fiche-light-880.webp 880w" sizes="260px" width="880" height="1913" alt="Bahia’s record, adult female, with Feeding, Molt, Water and More buttons"></picture></div>
-  </div>
-</section>
-
-<section class="band intro">
-  <div class="wrap mid">
-    <h2 class="rv">A jumping spider can’t tell you what’s wrong.</h2>
-    <p class="lead rv">Here is what worries keepers most, and what the app changes.</p>
-  </div>
-</section>
-
-<div id="features">
-
-<section class="feat t-moss">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“I forgot to feed her again.”</p>
-      <h2>The app tells you who to feed today.</h2>
-      <p>A reminder at the right time. One tap: “Done”.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/elevage-dark-440.webp 440w, ../img/en/elevage-dark-880.webp 880w" sizes="320px"><img src="../img/en/elevage-light-880.webp" srcset="../img/en/elevage-light-440.webp 440w, ../img/en/elevage-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Today section of the Collection screen: “Feeding · Bahia, last fed 6 days ago” with a Done button"></picture></div>
-  </div>
-</section>
-<section class="feat t-apricot">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“When was her last molt again?”</p>
-      <h2>Her whole story, at a glance.</h2>
-      <p>Feedings, molts, refusals and egg sacs, each with its date.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/fiche-dark-440.webp 440w, ../img/en/fiche-dark-880.webp 880w" sizes="320px"><img src="../img/en/fiche-light-880.webp" srcset="../img/en/fiche-light-440.webp 440w, ../img/en/fiche-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Bahia’s record: photo, Feeding, Molt, Water and More buttons, and a feeding suggestion"></picture></div>
-  </div>
-</section>
-<section class="feat t-iris">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“She’s refused her fly for 5 days.”</p>
-      <h2>Premolt or problem? Now you have a reference.</h2>
-      <p>No feeding reminders during premolt. The app flags refusals that go on.</p>
-    </div>
-    <div class="ph peek low rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/diagnostic-dark-440.webp 440w, ../img/en/diagnostic-dark-880.webp 880w" sizes="320px"><img src="../img/en/diagnostic-light-880.webp" srcset="../img/en/diagnostic-light-440.webp 440w, ../img/en/diagnostic-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Diagnostic tab: “Refusing food” explains that, most of the time, a molt is coming or the spider simply isn’t hungry"></picture></div>
-  </div>
-</section>
-<section class="feat t-alert">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“She’s stuck in her molt. What do I do?”</p>
-      <h2>The right steps, right away.</h2>
-      <p>Signs, causes and what to do, sorted by urgency.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/probleme-dark-440.webp 440w, ../img/en/probleme-dark-880.webp 880w" sizes="320px"><img src="../img/en/probleme-light-880.webp" srcset="../img/en/probleme-light-440.webp 440w, ../img/en/probleme-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Problem page “Difficult molt or stuck leg”, marked Act quickly, with observed signs and possible causes"></picture></div>
-  </div>
-</section>
-<section class="feat t-water">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“Online, everyone says something different.”</p>
-      <h2>A guide that cites its sources.</h2>
-      <p>36 chapters, with their sources.</p>
-    </div>
-    <div class="ph peek rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/guide-dark-440.webp 440w, ../img/en/guide-dark-880.webp 880w" sizes="320px"><img src="../img/en/guide-light-880.webp" srcset="../img/en/guide-light-440.webp 440w, ../img/en/guide-light-880.webp 880w" sizes="320px" width="880" height="1913" loading="lazy" alt="Guide screen: Using the App tutorials and the featured chapter on vision"></picture></div>
-  </div>
-</section>
-<section class="feat t-stone wide">
-  <div class="wrap">
-    <div class="tx rv">
-      <p class="tag">“A notebook, a spreadsheet, and the rest in my head.”</p>
-      <h2>Everything in one place. On all your devices.</h2>
-      <p>iPhone, iPad and Mac, synced through iCloud, for free.</p>
-    </div>
-    <div class="pad rv"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/en/ipad-dark-720.webp 720w, ../img/en/ipad-dark-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px"><img src="../img/en/ipad-light-1440.webp" srcset="../img/en/ipad-light-720.webp 720w, ../img/en/ipad-light-1440.webp 1440w" sizes="(max-width: 900px) 90vw, 640px" width="1440" height="1920" loading="lazy" alt="The app on iPad: the collection on the left and Bahia’s record open on the right"></picture></div>
-  </div>
-</section>
-
-</div>
-
-<section class="band">
-  <div class="wrap mid">
-    <p class="tag t-plain rv">“Sounds complicated.”</p>
-    <h2 class="rv">Ready in 3 steps.</h2>
-    <ol class="steps">
-      <li class="rv"><h3>Add your spider</h3></li>
-      <li class="rv"><h3>Tap “Done”</h3></li>
-      <li class="rv"><h3>Follow the reminders</h3></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band velvet">
-  <div class="wrap mid">
-    <p class="tag t-plain rv">“Another account to create?”</p>
-    <h2 class="rv">No. Your data stays with you.</h2>
-    <p class="lead rv">The developer sees nothing you enter.</p>
-    <div class="facts">
-      <div class="rv"><h3>No account</h3></div>
-      <div class="rv"><h3>No ads, no tracking</h3></div>
-      <div class="rv"><h3>On your device and your iCloud</h3></div>
-      <div class="rv"><h3>“Data Not Collected”</h3></div>
-    </div>
-    <p class="more"><a href="privacy.html">Read the privacy policy</a></p>
-  </div>
-</section>
-
-<section class="band" id="pricing">
-  <div class="wrap">
-    <div class="mid">
-      <p class="tag t-plain rv">“Another subscription?”</p>
-      <h2 class="rv">The essentials are free. Forever.</h2>
-      <p class="lead rv">Premium, for large collections. Also available as a one-time lifetime purchase.</p>
-    </div>
-    <div class="price">
-      <div class="box rv">
-        <h3>Free</h3>
-        <ul>
-          <li>The full guide and the diagnostic</li>
-          <li>Today’s care and reminders</li>
-          <li>iCloud sync</li>
-          <li>Transferring records to another keeper</li>
-          <li>10 spider records, of 3 species</li>
-        </ul>
-        <div class="amt"><div class="big">$0</div><p>No time limit.</p></div>
-      </div>
-      <div class="box p rv">
-        <h3>Premium</h3>
-        <ul>
-          <li>Unlimited records and species</li>
-          <li>All the slings from a clutch at once</li>
-          <li>Printable QR labels for your tubs</li>
-          <li>Log export (CSV)</li>
-          <li>Family collection, managed together</li>
-          <li>Apple Family Sharing, up to 6 people</li>
-        </ul>
-        <div class="plans">
-          <div class="y"><p><b>Yearly</b>, one-week free trial</p><div class="big">$14.99 a year</div><p>That’s $1.25 a month.</p></div>
-          <div><p><b>Monthly</b></p><div class="big">$2.49</div><p>A month. Cancel anytime.</p></div>
-        </div>
-        <p class="fine">Prefer to pay once? Premium lifetime: $69.99.</p>
-      </div>
-    </div>
-    <p class="fine g">Reminder two days before the trial ends. Cancel anytime. Without Premium, your records stay editable. US prices: the App Store shows your local price.</p>
-  </div>
-</section>
-
-<section class="band soft" id="questions">
-  <div class="wrap">
-    <h2 class="mid rv">Your questions</h2>
-    <div class="faq">
-      <details open><summary><h3>What is Jumping Spider Care?</h3></summary><p>An iPhone, iPad and Mac app for people who keep jumping spiders, especially <i>Phidippus regius</i>. It brings together a husbandry log, care reminders, a diagnostic of common problems and a guide that cites its sources.</p></details>
-      <details><summary><h3>Is the app free?</h3></summary><p>Yes. The guide, the diagnostic, reminders and iCloud sync are free, with 10 spider records of 3 species. Optional Premium removes these limits.</p></details>
-      <details><summary><h3>Which species are supported?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> and <i>Hyllus walckenaeri</i>, plus six tarantulas of the genus <i>Typhochlaena</i>. You can also add other genera and species yourself.</p></details>
-      <details><summary><h3>Why has my jumping spider stopped eating?</h3></summary><p>Most of the time, this is normal: a molt is coming (premolt) or the spider simply isn’t hungry. A shriveled or very small abdomen, however, is a sign to take seriously; the app’s Diagnostic tab covers each case.</p></details>
-      <details><summary><h3>Do I need an account?</h3></summary><p>No. There is no account, no ads and no tracking. Your records stay on your device, and in your private iCloud if you turn on sync.</p></details>
-      <details><summary><h3>Can I use the app on iPhone, iPad and Mac?</h3></summary><p>Yes. Turn on iCloud sync in Settings › Storage on each device signed in to the same Apple Account. It’s free.</p></details>
-      <details><summary><h3>Can several people look after one collection?</h3></summary><p>Yes, with the Premium family collection. You invite someone, who can view the records or also manage them, and they get Premium for as long as they are part of the collection.</p></details>
-      <details><summary><h3>How do I give a spider away with its history?</h3></summary><p>On the record, tap “Transfer Record…” and send the file by AirDrop, Messages or email. The new owner opens it in the app and gets the photo and the full history. It’s free.</p></details>
-      <details><summary><h3>What happens if I stop Premium?</h3></summary><p>All your records stay viewable and editable. You just can’t add more beyond the free limit.</p></details>
-      <details><summary><h3>Does the app replace a vet?</h3></summary><p>No. The content is for information only. For an animal’s health, see a vet or a specialist.</p></details>
-    </div>
-    <p class="fine g">More questions? See the <a href="support.html">Support</a> page.</p>
-  </div>
-</section>
-
-<section class="hero end">
-  <h2>A well-kept spider.</h2>
-  <p class="lead">Free on iPhone, iPad and Mac.</p>
-  <div class="row"><a class="btn w" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Download on the App Store</a></div>
-  <svg class="spider" viewBox="0 0 280 190" aria-hidden="true"><path class="sil" fill-rule="evenodd" d="M140 8c66 0 116 44 124 104 1 10 6 14 12 18 5 4 5 12-2 14h-18v34c0 7-5 12-12 12s-12-5-12-12v-34H48v34c0 7-5 12-12 12s-12-5-12-12v-34H6c-7-2-7-10-2-14 6-4 11-8 12-18C24 52 74 8 140 8ZM101 62a24 24 0 1 0 0 48 24 24 0 1 0 0-48Zm78 0a24 24 0 1 0 0 48 24 24 0 1 0 0-48ZM58 74a9 9 0 1 0 0 18 9 9 0 1 0 0-18Zm164 0a9 9 0 1 0 0 18 9 9 0 1 0 0-18Z"/></svg>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav aria-label="Information"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Use</a><a href="mailto:yannick.berthoud@icloud.com">yannick.berthoud@icloud.com</a></nav>
-    <p>Jumping Spider Care is developed in Switzerland by Yannick Berthoud, Rue du Clédard 1, 1740 Neyruz. The content is for information only and does not replace a specialist’s advice.</p>
-    <p>Apple, iPhone, iPad, Mac, iCloud and App Store are trademarks of Apple Inc.</p>
-    <nav class="langs" aria-label="Language"><a href="../" lang="fr" hreflang="fr">Français</a><a href="./" lang="en" hreflang="en" aria-current="page">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../es/" lang="es" hreflang="es">Español</a></nav>
-    <p>© 2026 Yannick Berthoud</p>
-  </div>
-</footer>
-
-<script>
-(function () {
-  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  document.documentElement.classList.add('anim');
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
-  document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
-})();
-</script>
+<body class="jsc">
+<header class="nb"><div class="w"><a class="me" href="/en/">GoldMacaw</a><nav aria-label="Apps" class="ap"><a href="/kidtandem/en/"><img alt="" height="42" src="/kidtandem/assets/icon.svg" width="42"/>KidTandem</a><a href="/gifts/en/"><img alt="" height="42" src="/gifts/img/icone-180.png" width="42"/>Gifts</a><a href="/immersive-language/en/"><img alt="" class="cfi" height="35" src="/commun/cafe.webp" width="42"/>Immersive Language</a><a aria-current="page" href="/PhidippusRegiusApp/en/"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</a></nav><details class="mn mob" name="m"><summary>Apps</summary><div><a href="/kidtandem/en/"><img alt="" height="42" src="/kidtandem/assets/icon.svg" width="42"/>KidTandem</a><a href="/gifts/en/"><img alt="" height="42" src="/gifts/img/icone-180.png" width="42"/>Gifts</a><a href="/immersive-language/en/"><img alt="" class="cfi" height="35" src="/commun/cafe.webp" width="42"/>Immersive Language</a><a aria-current="page" href="/PhidippusRegiusApp/en/"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</a></div></details><details class="mn" name="m"><summary><img alt="" class="fl" height="16" src="/commun/drapeaux/gb.svg" width="22"/><span class="ln">English</span></summary><div class="lgs"><a href="/PhidippusRegiusApp/" hreflang="fr" lang="fr"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/fr.svg" width="22"/>Français</a><a aria-current="true" href="/PhidippusRegiusApp/en/" hreflang="en" lang="en"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/gb.svg" width="22"/>English</a><a href="/PhidippusRegiusApp/de/" hreflang="de" lang="de"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/de.svg" width="22"/>Deutsch</a><a href="/PhidippusRegiusApp/it/" hreflang="it" lang="it"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/it.svg" width="22"/>Italiano</a><a href="/PhidippusRegiusApp/es/" hreflang="es" lang="es"><img alt="" class="fl" height="16" loading="lazy" src="/commun/drapeaux/es.svg" width="22"/>Español</a></div></details></div></header>
+<div class="top"><div class="sb w"><span class="me"><img alt="" height="42" src="/PhidippusRegiusApp/img/icon-256.png" width="42"/>Jumping Spider Care</span><nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#questions">Questions</a></nav><details class="mn" name="m"><summary>Help and legal</summary><div><a href="/PhidippusRegiusApp/en/support.html">Support</a><a href="/PhidippusRegiusApp/en/privacy.html">Privacy</a><a href="/PhidippusRegiusApp/en/terms.html">Terms of Use</a><a class="ex" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA (Apple)</a></div></details></div>
+<section class="op w" id="haut"><p class="kk">The husbandry app for jumping spiders.</p><h1>The right care.<br/>At the right time.</h1><p class="lead">You know who to feed, when to worry and what to do. All that’s left is to enjoy them.</p><a class="btn" href="https://apps.apple.com/app/jumping-spider-care/id6845608621">Download on the App Store</a><span class="pf"><svg aria-label="iPhone" role="img" viewbox="0 0 28 24"><title>iPhone</title><rect height="21" rx="3" width="12" x="8" y="1.5"></rect><path d="M12.5 19.5h3"></path></svg><svg aria-label="iPad" role="img" viewbox="0 0 28 24"><title>iPad</title><rect height="21" rx="2.6" width="19" x="4.5" y="1.5"></rect><path d="M12 19.5h4"></path></svg><svg aria-label="Mac" role="img" viewbox="0 0 28 24"><title>Mac</title><rect height="12.5" rx="1.8" width="18" x="5" y="4"></rect><path d="M1.5 20.2h25"></path></svg></span><small>Free · No account · No ads</small></section>
+<div class="st3"><div class="ph"><img alt="The app’s Guide screen, with the featured chapter on vision" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/en/guide-dark-880.webp" width="880"/></div><div class="ph"><img alt="Collection screen: a feeding due today for Bahia, with a Done button, then the six spiders in the collection" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/en/elevage-dark-880.webp" width="880"/></div><div class="ph"><img alt="Bahia’s record, adult female, with Feeding, Molt, Water and More buttons" fetchpriority="high" height="1913" src="/PhidippusRegiusApp/img/en/fiche-dark-880.webp" width="880"/></div></div></div>
+<main><section class="sec w" id="features"><div class="hd c"><h2>A jumping spider can’t tell you what’s wrong.</h2><p class="lead">Here is what worries keepers most, and what the app changes.</p></div>
+<div class="bn"><article class="gl o t4"><div class="tx"><p class="sq">“I forgot to feed her again.”</p><h3>The app tells you who to feed today.</h3><p>A reminder at the right time. One tap: “Done”.</p></div><div class="ph"><img alt="Today section of the Collection screen: “Feeding · Bahia, last fed 6 days ago” with a Done button" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/en/elevage-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">“When was her last molt again?”</p><h3>Her whole story, at a glance.</h3><p>Feedings, molts, refusals and egg sacs, each with its date.</p></div><div class="ph"><img alt="Bahia’s record: photo, Feeding, Molt, Water and More buttons, and a feeding suggestion" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/en/fiche-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">“She’s refused her fly for 5 days.”</p><h3>Premolt or problem? Now you have a reference.</h3><p>No feeding reminders during premolt. The app flags refusals that go on.</p></div><div class="ph"><img alt="Diagnostic tab: “Refusing food” explains that, most of the time, a molt is coming or the spider simply isn’t hungry" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/en/diagnostic-dark-880.webp" width="880"/></div></article><article class="gl o t4"><div class="tx"><p class="sq">“She’s stuck in her molt. What do I do?”</p><h3>The right steps, right away.</h3><p>You see what’s urgent and what to do, without losing an hour searching.<span class="dt">Signs, causes and what to do, sorted by urgency.</span></p></div><div class="ph"><img alt="Problem page “Difficult molt or stuck leg”, marked Act quickly, with observed signs and possible causes" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/en/probleme-dark-880.webp" width="880"/></div></article><article class="gl o t2"><div class="tx"><p class="sq">“Online, everyone says something different.”</p><h3>A guide that cites its sources.</h3><p>One clear answer instead of ten conflicting opinions. And you can check where it comes from.<span class="dt">36 chapters, with their sources.</span></p></div><div class="ph"><img alt="Guide screen: Using the App tutorials and the featured chapter on vision" height="1913" loading="lazy" src="/PhidippusRegiusApp/img/en/guide-dark-880.webp" width="880"/></div></article><article class="gl o t4"><div class="tx"><p class="sq">“A notebook, a spreadsheet, and the rest in my head.”</p><h3>Everything in one place. On all your devices.</h3><p>Your journal is wherever you are: by the enclosure, on the sofa or at your desk. It’s free.<span class="dt">iPhone, iPad and Mac, synced through iCloud, for free.</span></p></div><div class="pad"><img alt="The app on iPad: the collection on the left and Bahia’s record open on the right" height="1920" loading="lazy" src="/PhidippusRegiusApp/img/en/ipad-dark-1440.webp" width="1440"/></div></article></div></section>
+<section class="sec w"><div class="hd"><p class="sq">“Sounds complicated.”</p><h2>Ready in 3 steps.</h2></div><ol class="sp"><li class="gl"><h3>Add your spider</h3></li><li class="gl"><h3>Tap “Done”</h3></li><li class="gl"><h3>Follow the reminders</h3></li></ol></section>
+<section class="sec w"><div class="gl o pv"><p class="sq">“Another account to create?”</p><h2>No. Your data stays with you.</h2><p class="lead">The developer sees nothing you enter.</p><ul class="fx"><li>No account</li><li>No ads</li><li>On your device and your iCloud</li></ul><p><a href="/PhidippusRegiusApp/en/privacy.html">Read the privacy policy</a></p></div></section>
+<section class="sec w" id="pricing"><div class="hd"><p class="sq">“Another subscription?”</p><h2>The essentials are free. Forever.</h2><p class="lead">Premium, for large collections. Also available as a one-time lifetime purchase.</p></div>
+<div class="px"><div class="gl"><h3>Free</h3><ul>
+<li>The full guide and the diagnostic</li>
+<li>Today’s care and reminders</li>
+<li>iCloud sync</li>
+<li>Transferring records to another keeper</li>
+<li>10 spider records, of 3 species</li>
+</ul><div class="pl"><div><p class="big">$0</p><p>No time limit.</p></div></div></div><div class="gl o p"><h3>Premium</h3><ul>
+<li>Unlimited records and species</li>
+<li>All the slings from a clutch at once</li>
+<li>Printable QR labels for your tubs</li>
+<li>Log export (CSV)</li>
+<li>Family collection, managed together</li>
+<li>Apple Family Sharing, up to 6 people</li>
+</ul><div class="pl"><div><p><b>Yearly</b>, one-week free trial</p><div class="big">$14.99 a year</div><p>That’s $1.25 a month.</p></div><div><p><b>Monthly</b></p><div class="big">$2.49</div><p>A month. Cancel anytime.</p></div></div><p>Prefer to pay once? Premium lifetime: $69.99.</p></div></div><p class="fine">Reminder two days before the trial ends. Cancel anytime. Without Premium, your records stay editable. US prices: the App Store shows your local price.</p></section>
+<section class="sec w fq" id="questions"><div><h2>Your questions</h2><p class="lead" style="margin-top:18px">More questions? See the <a href="/PhidippusRegiusApp/en/support.html">Support</a> page.</p></div><div><details open=""><summary><h3>What is Jumping Spider Care?</h3></summary><p>An iPhone, iPad and Mac app for people who keep jumping spiders, especially <i>Phidippus regius</i>. It brings together a husbandry log, care reminders, a diagnostic of common problems and a guide that cites its sources.</p></details><details><summary><h3>Is the app free?</h3></summary><p>Yes. The guide, the diagnostic, reminders and iCloud sync are free, with 10 spider records of 3 species. Optional Premium removes these limits.</p></details><details><summary><h3>Which species are supported?</h3></summary><p><i>Phidippus regius</i>, <i>Phidippus audax</i>, <i>Phidippus otiosus</i>, <i>Hyllus diardi</i> and <i>Hyllus walckenaeri</i>, plus six tarantulas of the genus <i>Typhochlaena</i>. You can also add other genera and species yourself.</p></details><details><summary><h3>Why has my jumping spider stopped eating?</h3></summary><p>Most of the time, this is normal: a molt is coming (premolt) or the spider simply isn’t hungry. A shriveled or very small abdomen, however, is a sign to take seriously; the app’s Diagnostic tab covers each case.</p></details><details><summary><h3>Do I need an account?</h3></summary><p>No. There is no account and no ads. Your records stay on your device, and in your private iCloud if you turn on sync.</p></details><details><summary><h3>Can I use the app on iPhone, iPad and Mac?</h3></summary><p>Yes. Turn on iCloud sync in Settings › Storage on each device signed in to the same Apple Account. It’s free.</p></details><details><summary><h3>Can several people look after one collection?</h3></summary><p>Yes, with the Premium family collection. You invite someone, who can view the records or also manage them, and they get Premium for as long as they are part of the collection.</p></details><details><summary><h3>How do I give a spider away with its history?</h3></summary><p>On the record, tap “Transfer Record…” and send the file by AirDrop, Messages or email. The new owner opens it in the app and gets the photo and the full history. It’s free.</p></details><details><summary><h3>What happens if I stop Premium?</h3></summary><p>All your records stay viewable and editable. You just can’t add more beyond the free limit.</p></details><details><summary><h3>Does the app replace a vet?</h3></summary><p>No. The content is for information only. For an animal’s health, see a vet or a specialist.</p></details></div></section><section class="sec w" id="aide-app"><div class="hd"><h2>Support</h2></div><ul class="hp"><li><a href="/PhidippusRegiusApp/en/support.html#araignee-sur-le-dos-t">Spider on its back: do not move it</a></li><li><a href="/PhidippusRegiusApp/en/support.html#retirer-acces-t">Remove an invited person’s access</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q4">Is my data backed up?</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q5">How do I transfer a record to another keeper?</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q6">Can I sync my records between iPhone and iPad?</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q7">How does the family collection work?</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q8">I don’t get care reminders.</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q9">How do I restore my Premium purchases?</a></li><li><a href="/PhidippusRegiusApp/en/support.html#q10">How do I change the app’s language?</a></li></ul></section>
+<section class="sec w"><div class="gl o fi"><h2>A well-kept spider.</h2><p class="lead">Free to start.</p><a class="btn" href="https://apps.apple.com/app/id6845608621">Download on the App Store</a><span class="pf"><svg aria-label="iPhone" role="img" viewbox="0 0 28 24"><title>iPhone</title><rect height="21" rx="3" width="12" x="8" y="1.5"></rect><path d="M12.5 19.5h3"></path></svg><svg aria-label="iPad" role="img" viewbox="0 0 28 24"><title>iPad</title><rect height="21" rx="2.6" width="19" x="4.5" y="1.5"></rect><path d="M12 19.5h4"></path></svg><svg aria-label="Mac" role="img" viewbox="0 0 28 24"><title>Mac</title><rect height="12.5" rx="1.8" width="18" x="5" y="4"></rect><path d="M1.5 20.2h25"></path></svg></span></div></section></main>
+<footer class="pi"><div class="w"><nav><a href="/en/">GoldMacaw</a><a href="/PhidippusRegiusApp/en/support.html">Support</a><a href="/PhidippusRegiusApp/en/privacy.html">Privacy</a><a href="/PhidippusRegiusApp/en/terms.html">Terms of Use</a><a class="ex" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">EULA (Apple)</a><a href="/credits/en/">Credits and transparency</a></nav><p>The content is for information only and does not replace a specialist’s advice.</p><p>Apple, iPhone, iPad, Mac, iCloud and App Store are trademarks of Apple Inc.</p><p>© 2026 GoldMacaw</p><p>Photos: spidereyes2020 and Kaldari (CC0), Amandine Aué (with permission), <a href="https://www.inaturalist.org/observations/316971911">Rainer Breitling</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped).</p><nav aria-label="Language" class="lg"><a href="/PhidippusRegiusApp/" hreflang="fr" lang="fr">Français</a><a aria-current="page" href="/PhidippusRegiusApp/en/" hreflang="en" lang="en">English</a><a href="/PhidippusRegiusApp/de/" hreflang="de" lang="de">Deutsch</a><a href="/PhidippusRegiusApp/it/" hreflang="it" lang="it">Italiano</a><a href="/PhidippusRegiusApp/es/" hreflang="es" lang="es">Español</a></nav></div></footer>
+<script>addEventListener('click',e=>document.querySelectorAll('.mn[open]').forEach(d=>d.contains(e.target)||(d.open=false)));(f=()=>{const h=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=h&&h.closest('details');if(d&&!d.open){d.open=true;h.scrollIntoView()}})();addEventListener('hashchange',f);addEventListener('keydown',e=>e.key=='Escape'&&document.querySelectorAll('.mn[open]').forEach(d=>d.open=false))</script>
 </body>
 </html>
